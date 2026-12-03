@@ -328,13 +328,13 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
 <body>
 <div id="topbar">
   <span class="dot"></span>
-  <span><strong>Scholar Street is an IRS-approved 501(c)(3) public charity</strong> &mdash; EIN 42-2704061 &middot; Arlington, Virginia &middot; Contributions are tax-deductible under IRC &#167;170.</span>
+  <span><strong>Scholar Street is an IRS-approved 501(c)(3) public charity</strong> &mdash; EIN 42-2704061 &middot; Contributions are tax-deductible under IRC &#167;170.</span>
 </div>
 <nav id="mainNav">
-  <a class="nav-logo" href="/">
+  <a class="nav-logo" href="/" aria-label="Scholar Street">
     <div class="nav-crest"><img src="/img/logo/mark-138.png" alt="" width="54" height="46"></div>
     <div class="nav-brand">
-      <span class="nav-name"><span style="color:#1B2E4B">Scholar</span><span style="color:#C8A84B;margin-left:7px">Street</span></span>
+      <span class="nav-name"><span style="color:#1B2E4B">Scholar</span> <span style="color:#C8A84B;margin-left:7px">Street</span></span>
       <span class="nav-type">Scholarship Granting Organization</span>
     </div>
   </a>
@@ -343,6 +343,7 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
     <li><a href="/">Home</a></li>
     <li><a href="impact.html">Impact</a></li>
     <li><a href="platform.html">Our Difference</a></li>
+    <li><a href="partner.html">Partner With Us</a></li>
     <li><a href="va-eistc.html">VA EISTC</a></li>
     <li><a href="team.html" class="active">Our Team</a></li>
     <li><a href="news.html">News</a></li>
@@ -514,7 +515,7 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
             <div class="side-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z"/><circle cx="12" cy="11" r="2.6"/></svg></div>
             <div>
               <div class="side-k">Organization</div>
-              <div class="side-v">Scholar Street SGO<br>Arlington, Virginia</div>
+              <div class="side-v">Scholar Street SGO</div>
             </div>
           </div>
         </div>
@@ -586,7 +587,7 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
       </div>
       <div class="fcol">
         <h5>Program</h5>
-        <a href="impact.html#why-25f">Why &#167;25F</a>
+        <a href="/#why-25f">Why &#167;25F</a>
         <a href="impact.html#how-it-works">How It Works</a>
         <a href="impact.html">Targeted Impact</a>
         <a href="platform.html">Our Difference</a>
@@ -606,7 +607,7 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
         <a href="families.html">For Families</a>
         <a href="donate.html">Donate</a>
         <a href="apply.html">Apply for a Scholarship</a>
-        <a href="team.html#contact">Partner With Us</a>
+        <a href="partner.html">Partner With Us</a>
         <a href="team.html#contact">Contact</a>
       </div>
     </div>
@@ -618,6 +619,17 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
 </footer>
 <script>
 document.addEventListener('DOMContentLoaded',function(){
+  // ---- Contact form: pre-tick an interest from the URL ----
+  // e.g. /contact?interest=partner-school
+  var interestFromUrl = {
+    'partner-school': 'Becoming a partner school'
+  }[new URLSearchParams(location.search).get('interest')];
+  if(interestFromUrl){
+    document.querySelectorAll('input[name="Interested in"]').forEach(function(box){
+      if(box.value === interestFromUrl){ box.checked = true; }
+    });
+  }
+
   // ---- Formspree forms: submit via fetch so the visitor stays on the page ----
   document.querySelectorAll('form[data-formspree]').forEach(function(form){
     var id = form.getAttribute('data-formspree');
@@ -632,6 +644,8 @@ document.addEventListener('DOMContentLoaded',function(){
       var label = btn ? btn.textContent : '';
       if(btn){ btn.disabled = true; btn.textContent = 'Sending...'; }
       if(status){ status.className = 'form-status'; status.textContent = ''; }
+      // Read before form.reset() clears the checkbox.
+      var partnerSchool = !!form.querySelector('input[name="Interested in"][value="Becoming a partner school"]:checked');
       fetch('https://formspree.io/f/' + id, {
         method: 'POST',
         body: new FormData(form),
@@ -651,6 +665,15 @@ document.addEventListener('DOMContentLoaded',function(){
           // Google Ads conversion. Formspree has accepted the submission at
           // this point, so this counts a real lead rather than a click.
           if(typeof reportAdsConversion === 'function'){ reportAdsConversion('contact_form'); }
+          // School leads get their own event so they can be counted apart
+          // from family and donor inquiries. No form fields are sent.
+          // source_page is the page that linked here (?from=partner gives
+          // /partner.html), or this page when there is no from= value.
+          if(partnerSchool && typeof gtag === 'function'){
+            var from = new URLSearchParams(location.search).get('from');
+            var sourcePage = /^[a-z0-9-]+$/.test(from || '') ? '/' + from + '.html' : window.location.pathname;
+            gtag('event', 'partner_school_inquiry', { form_location: 'contact', source_page: sourcePage });
+          }
         } else {
           return r.json().then(function(d){
             throw new Error((d.errors && d.errors.map(function(x){return x.message;}).join(', ')) || 'Submission failed');
