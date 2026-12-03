@@ -296,6 +296,11 @@
       },
       "updates": [
         {
+          "date": "2026-12-02",
+          "text": "The White House names Gov. Hobbs among six “Democrat governors” who have “outright rejected” the program.",
+          "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
+        },
+        {
           "date": "2026-11-30",
           "text": "U.S. Education Secretary Linda McMahon says Gov. Hobbs is “the latest Democrat Governor to opt OUT of the Education Freedom Tax Credit.”",
           "url": "https://pjmedia.com/catherinesalgado/2026/11/30/arizona-governor-kills-school-choice-mcmahon-deplores-the-consequences-n4959886"
@@ -581,6 +586,11 @@
       "currentGovernor": "JB Pritzker",
       "updates": [
         {
+          "date": "2026-12-02",
+          "text": "The White House names Gov. Pritzker among six “Democrat governors” who have “outright rejected” the program.",
+          "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
+        },
+        {
           "date": "2026-12-01",
           "text": "State Rep. Mike Coffey (R) and other House Republicans urge Gov. Pritzker to reconsider: “I strongly urge Gov. Pritzker to reconsider his stance on this opportunity.”",
           "url": "https://www.wandtv.com/2026/12/01/il-house-gop-bash-pritzker-opting-illinois-out-federal-scholarship-tax-credit-program/"
@@ -754,6 +764,11 @@
       "currentGovernor": "Wes Moore",
       "updates": [
         {
+          "date": "2026-12-01",
+          "text": "Chalkbeat reports Gov. Moore wrote to Treasury Secretary Bessent in October that he wants to find a “responsible way to make this program work,” raising concerns about student protections, oversight and public schools.",
+          "url": "https://www.chalkbeat.org/2026/12/01/wes-moore-concerns-over-federal-school-choice-tax-credit/"
+        },
+        {
           "date": "2026-11-20",
           "text": "Asked whether Maryland will take part, Gov. Moore’s spokesperson tells WTOP there is “nothing to report right now.”",
           "url": "https://wtop.com/local/2026/11/will-any-part-of-the-dc-region-opt-in-to-new-federal-scholarship-tax-credit/"
@@ -798,6 +813,11 @@
           "url": "https://bridgemi.com/michigan-politics/gretchen-whitmer-may-punt-on-education-tax-credit-wont-run-for-president/"
         },
         {
+          "date": "2026-11-20",
+          "text": "Bridge Michigan reports 49 Democratic state legislators signed a letter that week urging Gov. Whitmer not to opt in.",
+          "url": "https://bridgemi.com/michigan-politics/gretchen-whitmer-may-punt-on-education-tax-credit-wont-run-for-president/"
+        },
+        {
           "date": "2026-10-22",
           "text": "Gov. Whitmer and four other Democratic governors write to Treasury Secretary Bessent asking for more guidance before they decide whether to opt in for 2027.",
           "url": "https://epe.brightspotcdn.com/b6/8f/28d4b31b40859dbedd995b9a3f04/ftsc-letter.pdf"
@@ -834,6 +854,11 @@
       "verified": true,
       "currentGovernor": "Tim Walz",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "text": "The White House names Gov. Walz among six “Democrat governors” who have “outright rejected” the program.",
+          "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
+        },
         {
           "date": "2026-03-24",
           "text": "Gov. Walz says Minnesota will not participate.",
@@ -1229,6 +1254,11 @@
       "currentGovernor": "Tina Kotek",
       "updates": [
         {
+          "date": "2026-12-02",
+          "text": "The White House names Gov. Kotek among six “Democrat governors” who have “outright rejected” the program.",
+          "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
+        },
+        {
           "date": "2026-10-02",
           "text": "Gov. Kotek’s office says she is reviewing the new federal rules but has no plans to change her position.",
           "url": "https://www.chalkbeat.org/2026/10/02/federal-education-tax-credits-rules-pose-test-for-democratic-governors/"
@@ -1259,6 +1289,11 @@
         "url": "https://www.pa.gov/agencies/revenue/business-tax-credits-and-economic-development-programs/business-tax-credits-and-incentives/educational-tax-credits"
       },
       "updates": [
+        {
+          "date": "2026-12-03",
+          "text": "Senate President Pro Tempore Kim Ward (R) urges Gov. Shapiro to opt Pennsylvania in before the Jan. 1 deadline: “The deadline is quickly approaching.”",
+          "url": "https://www.pasenategop.com/news/senate-president-pro-tempore-kim-ward-statement-deadline-approaching-for-pennsylvania-to-opt-into-the-federal-scholarship-tax-credit/"
+        },
         {
           "date": "2026-11-16",
           "text": "Gov. Shapiro’s office says it has no update to share, pointing to his Oct. 7 debate comments.",
@@ -1452,6 +1487,16 @@
       },
       "updates": [
         {
+          "date": "2026-12-02",
+          "text": "The White House names Gov. Spanberger among six “Democrat governors” who have “outright rejected” the program.",
+          "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "WTVR reports a spokesperson for Gov. Spanberger said “The Governor has been clear that Virginia will not be opting into this program this year.”",
+          "url": "https://wtvr.com/news/local-news/virginia-opts-out-federal-tax-credit-scholarship-program-nov-20-2026"
+        },
+        {
           "date": "2026-11-18",
           "text": "House Minority Leader Terry Kilgore and House Republicans announce legislation to require Virginia to take part in the program.",
           "url": "https://www.13newsnow.com/article/news/education/virginia-legislators-challenge-gov-spanbergers-block-on-federal-education-tax-credit/291-5c5d40b2-c1b1-4dfb-a4d5-04d47335d252"
@@ -1573,6 +1618,11 @@
       "currentGovernor": "Tony Evers",
       "updates": [
         {
+          "date": "2026-12-02",
+          "text": "The White House names Gov. Evers among six “Democrat governors” who have “outright rejected” the program.",
+          "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
+        },
+        {
           "date": "2026-04-02",
           "text": "In a radio address, Gov. Evers celebrates his veto and says public funds should go to public schools.",
           "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/41118a6"
@@ -1597,6 +1647,11 @@
       "irsListed": "2026-03-17",
       "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-11-19",
+          "text": "Gov. Morrisey opens applications for West Virginia’s first list of scholarship granting organizations; applications are due Dec. 9.",
+          "url": "https://governor.wv.gov/article/governor-morrisey-announces-applications-education-freedom-tax-credit"
+        },
         {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
