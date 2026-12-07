@@ -192,6 +192,12 @@
        spokesperson dated by the article); CNHI (PA, Topper's release
        "Thursday" = Dec. 3); Honolulu Star-Advertiser (HI, the governor's
        office "in an email Monday" = Nov. 30).
+     - 2026-12-07, Scholar Street's override (Mel, Dec. 7): Virginia set to
+       not-participating because Gov. Spanberger has said she will not take
+       part (Nov. 13, 17 and 20 entries). This replaces the Nov. 16 standing
+       decision to keep it opted-in while on the IRS list. Its opt-in date,
+       opt-in governor and IRS listing stay as history. SS_STATUS_OVERRIDES
+       holds the status, so a scheduled run cannot change it.
      - Wikipedia, "List of current United States governors."
      Each update's url is the source Ballotpedia cites for that event (the
      Virginia release's own URL is dead, so a news report of it stands in).
@@ -1505,7 +1511,7 @@
       ]
     },
     "VA": {
-      "status": "opted-in",
+      "status": "not-participating",
       "verified": true,
       "currentGovernor": "Abigail Spanberger",
       "optInDate": "2026-01-01",
@@ -1736,6 +1742,12 @@
      date, so it goes live when that PR is merged. Don't bump it on a run
      that changed nothing. */
   window.SS_UPDATED = '2026-12-07';
+
+  /* Statuses Scholar Street has set by hand. publish_state_pr.py holds any
+     scheduled run that changes one; only a person can lift an override. */
+  window.SS_STATUS_OVERRIDES = {
+    "VA": "not-participating (Mel, 2026-12-07: Gov. Spanberger declined)"
+  };
 
   /* Official governor's office website for each current governor, keyed by
      name as it appears above. From USA.gov's state pages (usa.gov/states/<state>),
