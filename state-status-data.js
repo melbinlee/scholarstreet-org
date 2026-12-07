@@ -185,6 +185,13 @@
        dated by the article) and 13News Now (VA, House Republicans' release
        "Wednesday" = Nov. 18); Florida Governor's release (FL, Nov. 20 SGO
        designations); KTTN (MO, Dec. 2 SGO application).
+     - 2026-12-07 additions (IRS list unchanged, as of Nov. 13): Treasury
+       release (AK, Dec. 4, first state to submit its SGO list to the IRS);
+       Jewish Insider (MD, Moore at the JCRC event "Friday" = Dec. 4; status
+       left pending-cold); Philadelphia Inquirer (PA, Dec. 6, the
+       spokesperson dated by the article); CNHI (PA, Topper's release
+       "Thursday" = Dec. 3); Honolulu Star-Advertiser (HI, the governor's
+       office "in an email Monday" = Nov. 30).
      - Wikipedia, "List of current United States governors."
      Each update's url is the source Ballotpedia cites for that event (the
      Virginia release's own URL is dead, so a news report of it stands in).
@@ -222,6 +229,11 @@
       "irsListed": "2026-03-17",
       "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-12-04",
+          "text": "Alaska becomes the first state to submit its list of qualifying scholarship granting organizations to the IRS; Gov. Dunleavy says “I would much rather see those dollars stay right here in Alaska.”",
+          "url": "https://home.treasury.gov/news/press-releases/sb0704"
+        },
         {
           "date": "2026-10-02",
           "text": "Gov. Dunleavy approves Alaska’s first 20 scholarship granting organizations; the state expects to submit its final list to the IRS by Dec. 1.",
@@ -504,6 +516,11 @@
       "currentGovernor": "Josh Green",
       "updates": [
         {
+          "date": "2026-11-30",
+          "text": "Gov. Green’s office says he “is meeting with groups on all sides of this issue” and “will make a decision before the end of the year.”",
+          "url": "https://www.staradvertiser.com/2026/12/01/hawaii-news/kokua-line/kokua-line-why-isnt-hawaii-enrolled-in-education-tax-credit/"
+        },
+        {
           "date": "2026-10-14",
           "text": "Gov. Green’s office says the proposed federal rules limit states’ ability to set their own requirements and priorities or ensure nondiscrimination, and cites the state constitution’s limits on public support for private schools.",
           "url": "https://www.edweek.org/policy-politics/democratic-holdouts-still-arent-committing-to-trumps-school-choice-program/2026/10"
@@ -763,6 +780,11 @@
       "verified": true,
       "currentGovernor": "Wes Moore",
       "updates": [
+        {
+          "date": "2026-12-04",
+          "text": "Gov. Moore says “I’m very clear I never want to leave money on the table when it comes to kids,” adding, “I also like to know what I’m signing up for.”",
+          "url": "https://jewishinsider.com/2026/12/wes-moore-education-tax-credit-jcrc-lox-and-legislators/"
+        },
         {
           "date": "2026-12-01",
           "text": "Chalkbeat reports Gov. Moore wrote to Treasury Secretary Bessent in October that he wants to find a “responsible way to make this program work,” raising concerns about student protections, oversight and public schools.",
@@ -1290,6 +1312,16 @@
       },
       "updates": [
         {
+          "date": "2026-12-06",
+          "text": "The Philadelphia Inquirer reports Gov. Shapiro has not decided; his spokesperson says the decision will be guided “solely by what is best for Pennsylvania’s students and schools.”",
+          "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-school-choice-tax-credit-program-20261206.html"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "State House Minority Leader Jesse Topper (R) urges Gov. Shapiro to opt in: “It has been nearly two months since Gov. Shapiro said he would make a decision in a matter of weeks.”",
+          "url": "https://www.cnhinews.com/cnhi/article_f5215883-74ec-4862-95e8-5741c9ce34ef.html"
+        },
+        {
           "date": "2026-12-03",
           "text": "Senate President Pro Tempore Kim Ward (R) urges Gov. Shapiro to opt Pennsylvania in before the Jan. 1 deadline: “The deadline is quickly approaching.”",
           "url": "https://www.pasenategop.com/news/senate-president-pro-tempore-kim-ward-statement-deadline-approaching-for-pennsylvania-to-opt-into-the-federal-scholarship-tax-credit/"
@@ -1703,7 +1735,7 @@
      was last reviewed and changed -- every update PR sets it to its run
      date, so it goes live when that PR is merged. Don't bump it on a run
      that changed nothing. */
-  window.SS_UPDATED = '2026-12-04';
+  window.SS_UPDATED = '2026-12-07';
 
   /* Official governor's office website for each current governor, keyed by
      name as it appears above. From USA.gov's state pages (usa.gov/states/<state>),
