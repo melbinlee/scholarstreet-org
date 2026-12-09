@@ -337,41 +337,6 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
   .sep-inner{flex-direction:column;gap:14px}
 }
 
-/* Tax credit calculator: reference only, not connected to the donation form. */
-.tc-band{padding:48px 0 0}
-.tc-calc{margin:0;background:var(--navy);border:1px solid var(--navy);color:#fff;
-  border-radius:var(--radius);padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.tc-calc h4{font-size:16.5px;color:#fff;margin-bottom:.35rem}
-.tc-intro{font-size:13.5px;color:rgba(255,255,255,.56);line-height:1.7;margin-bottom:1.1rem}
-.tc-field{margin-bottom:14px}
-.tc-field label,.tc-legend{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;
-  color:rgba(255,255,255,.7);margin-bottom:6px}
-.tc-money{position:relative}
-.tc-money span{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:rgba(255,255,255,.45);font-size:15px}
-.tc-input{width:100%;padding:11px 12px 11px 26px;border-radius:8px;font-size:16px;font-family:inherit;
-  color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);outline:none}
-.tc-input:focus{border-color:var(--gold);background:rgba(255,255,255,.11)}
-.tc-filer{display:flex;gap:8px;flex-wrap:wrap;border:0;padding:0;margin:0}
-.tc-filer label{display:flex;align-items:center;gap:7px;cursor:pointer;font-size:13.5px;
-  color:rgba(255,255,255,.8);padding:8px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.18)}
-.tc-filer input{accent-color:var(--gold)}
-.tc-filer label:has(input:checked){border-color:var(--gold);color:#fff}
-.tc-results{background:rgba(0,0,0,.14);border-radius:10px;padding:18px 20px;font-size:14px}
-.tc-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:7px 0;
-  border-bottom:1px solid rgba(255,255,255,.08);color:rgba(255,255,255,.75)}
-.tc-row b{color:#fff;white-space:nowrap}
-.tc-row.tc-credit b{color:var(--gold)}
-.tc-row.tc-total{border-bottom:0;padding-top:10px}
-.tc-row.tc-total span,.tc-row.tc-total b{font-weight:700;color:#fff}
-.tc-tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;color:var(--navy);
-  background:var(--gold);border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:1px}
-.tc-note{font-size:12.5px;color:rgba(255,255,255,.6);padding:2px 0 6px;line-height:1.5}
-.tc-note:empty{display:none}
-.tc-hint{font-size:11.5px;color:rgba(255,255,255,.5);margin-top:5px;line-height:1.45}
-.tc-disclaimer{grid-column:1/-1;font-size:12.5px;color:rgba(255,255,255,.5);line-height:1.7;
-  border-top:1px solid rgba(255,255,255,.1);padding-top:16px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.tc-disclaimer p{flex:1 1 380px;margin:0}
-@media(max-width:760px){.tc-calc{grid-template-columns:1fr;padding:20px;gap:20px}}
 </style>
 
 </head>
@@ -452,57 +417,18 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
   </div>
 </div>
 
-<section class="tc-band">
+<section id="stock">
   <div class="wrap">
-    <!-- Reference-only calculator. It takes no payment and is not connected
-         to the donation form. The math is in tax-credit.js, shared with the
-         donation form's calculator, and Virginia's numbers come from its State
-         Credit Program record (edited in Salesforce), not from this page. -->
-    <div class="tc-calc" id="tc-calc">
-      <div>
-        <h4>Estimate your tax credits</h4>
-        <p class="tc-intro">Try different amounts to see what each credit is worth. Your gift is the two
-        amounts added together: the whole gift earns the Virginia credit, and the &#167;25F part also
-        earns the federal credit. For reference only. This does not make a donation.</p>
-        <div class="tc-field">
-          <label for="tc-eistc">EISTC</label>
-          <div class="tc-money"><span>$</span><input class="tc-input" id="tc-eistc" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
-          <div class="tc-hint">The part of your gift not designated for &#167;25F. Leave it empty if you&rsquo;re not giving through EISTC.</div>
-        </div>
-        <div class="tc-field">
-          <label for="tc-25f">&#167;25F</label>
-          <div class="tc-money"><span>$</span><input class="tc-input" id="tc-25f" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
-          <div class="tc-hint">The part you designate for the federal credit.</div>
-        </div>
-        <fieldset class="tc-field tc-filer">
-          <legend class="tc-legend">Filer type</legend>
-          <label><input type="radio" name="tc-filer" value="individual" checked> Individual</label>
-          <label><input type="radio" name="tc-filer" value="couple"> Married couple (filing jointly)</label>
-        </fieldset>
-      </div>
-
-      <div class="tc-results" aria-live="polite">
-        <div class="tc-row"><span>Your gift</span><b id="tc-out-gift">$0</b></div>
-        <div class="tc-note" id="tc-note-gift"></div>
-        <div class="tc-row tc-credit"><span>Virginia EISTC credit (<span id="tc-rate">65%</span>)</span><b id="tc-out-eistc">$0</b></div>
-        <div class="tc-note" id="tc-note-eistc"></div>
-        <div class="tc-row tc-credit"><span>Federal &#167;25F credit <span class="tc-tag">Begins January 1, 2027</span></span><b id="tc-out-25f">$0</b></div>
-        <div class="tc-note" id="tc-note-25f"></div>
-        <div class="tc-row tc-total"><span>Total credits</span><b id="tc-out-credits">$0</b></div>
-        <div class="tc-row tc-total"><span>Your cost after credits</span><b id="tc-out-net">$0</b></div>
-      </div>
-
-      <div class="tc-disclaimer">
-        <p>This is an estimate for reference only, not tax advice. EISTC gifts
-        require preauthorization from the Virginia Department of Education
-        before you give. <span id="tc-stacking-note"></span>Federal rules for &#167;25F
-        are still being finalized by the IRS. Talk to your tax advisor, and contact
-        us to start an EISTC gift.</p>
-        <p id="tc-unavailable" hidden>The calculator could not load Virginia&rsquo;s credit figures
-        right now. Please try again later, or email us and we&rsquo;ll work out the numbers with you.</p>
-        <a href="mailto:info@scholarstreet.org?subject=Virginia%20EISTC%20Inquiry" class="btn-gold">Ask about EISTC</a>
-      </div>
-    </div>
+    <div class="s-eyebrow">Gifts of Stock</div>
+    <h2 class="s-title">Give cash or<br><em>appreciated stock.</em></h2>
+    <p class="s-lead">The EISTC accepts marketable securities, such as stocks and mutual funds, as
+    well as cash. Either way, the credit is 65% of the value of your donation, and the Virginia
+    Department of Education must preauthorize your gift before you give.</p>
+    <p class="s-lead">A gift of appreciated stock may also help you avoid capital gains tax on the
+    appreciation, and the deduction on the remaining 35% described above may still apply. How
+    these rules work depends on your own situation, so talk with a tax professional before you
+    give. The federal &#167;25F credit is different: it applies to cash gifts only.</p>
+    <p><a href="mailto:info@scholarstreet.org?subject=Virginia%20EISTC%20Stock%20Gift" class="btn-gold">Ask about a stock gift</a></p>
   </div>
 </section>
 
@@ -876,56 +802,6 @@ document.addEventListener('DOMContentLoaded',function(){
   },{threshold:0.12});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 });
-</script>
-<script src="tax-credit.js"></script>
-<script>
-/* Tax credit calculator. Reference only: no payment, no link to the form.
-   The math and notes come from tax-credit.js; Virginia's rate and limits come
-   from its program record, served by the donation platform. */
-(function(){
-  var $ = function(id){ return document.getElementById(id); };
-  if(!$('tc-calc') || !window.TaxCredit) return;
-  var PROGRAMS = 'https://scholarship-insights.com/api/state-credit-programs?state=VA';
-  var calc = null;
-
-  function unavailable(){
-    $('tc-unavailable').hidden = false;
-    ['tc-eistc', 'tc-25f'].forEach(function(id){ $(id).disabled = true; });
-  }
-
-  function update(){
-    if(!calc) return;
-    var couple = document.querySelector('input[name="tc-filer"]:checked').value === 'couple';
-    var r = calc.boxes($('tc-eistc').value, $('tc-25f').value, couple);
-    var n = calc.notes(r, couple);
-    $('tc-out-gift').textContent = calc.money(r.gift);
-    $('tc-note-gift').textContent = n.gift;
-    $('tc-out-eistc').textContent = calc.money(r.stateCredit);
-    $('tc-note-eistc').textContent = n.state;
-    $('tc-out-25f').textContent = calc.money(r.f25Credit);
-    $('tc-note-25f').textContent = n.f25;
-    $('tc-out-credits').textContent = calc.money(r.totalCredits);
-    $('tc-out-net').textContent = calc.money(r.netCost);
-  }
-
-  ['tc-eistc', 'tc-25f'].forEach(function(id){ $(id).addEventListener('input', update); });
-  document.querySelectorAll('input[name="tc-filer"]').forEach(function(r){ r.addEventListener('change', update); });
-
-  fetch(PROGRAMS)
-    .then(function(res){ return res.ok ? res.json() : null; })
-    .then(function(j){
-      var row = j && j.programs && j.programs[0];
-      if(!row || !(Number(row.individual_credit_rate) > 0)) return unavailable();
-      calc = window.TaxCredit.forProgram(window.TaxCredit.fromRow(row));
-      $('tc-rate').textContent = (Math.round(Number(row.individual_credit_rate) * 10000) / 100) + '%';
-      if(row.stacking_with_25f !== 'allowed'){
-        $('tc-stacking-note').textContent = 'Whether Virginia allows its credit on a gift that is also '
-          + 'designated for \u00a725F is not yet confirmed, so treat the combined figure as provisional. ';
-      }
-      update();
-    })
-    .catch(unavailable);
-})();
 </script>
 </body>
 </html>
