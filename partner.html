@@ -375,11 +375,21 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
   @media(max-width:760px){.nocost .wrap{flex-direction:column;align-items:flex-start;gap:12px}.glance{max-width:none;margin-left:0}}
   .cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
   /* school portal screenshots: full images, never cropped, so the Demo data label stays visible */
-  .shots{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;align-items:start}
+  /* one full-width row each: the student detail is the hero, the applicant list sits below */
+  .shots{display:grid;grid-template-columns:1fr;gap:28px;max-width:1100px;margin:0 auto}
   .shot{margin:0;background:#fff;border:1px solid var(--hair);border-radius:var(--radius);padding:12px;box-shadow:0 10px 28px rgba(16,38,64,.08)}
+  .shot-open{display:block;border-radius:6px;cursor:zoom-in}
+  .shot-open:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   .shot img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--hair)}
   .shot figcaption{color:var(--text-mid);font-size:.95rem;padding:12px 4px 2px}
-  @media(max-width:860px){.shots{grid-template-columns:1fr}}
+  @media(max-width:520px){.shot{padding:0;border:0;background:none;box-shadow:none}.shot figcaption{padding:10px 0 0}}
+  /* lightbox: native dialog, so Esc and focus handling come from the browser */
+  .lightbox{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
+  .lightbox::backdrop{background:rgba(10,22,38,.88)}
+  .lightbox[open]{display:flex;align-items:center;justify-content:center}
+  .lightbox img{max-width:96vw;max-height:92vh;width:auto;height:auto;border-radius:6px;background:#fff;cursor:zoom-out}
+  .lightbox-close{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:1.6rem;line-height:1;cursor:pointer}
+  .lightbox-close:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   /* public school partnerships: sits directly under the Customized to you banner */
   .pubschool{padding-top:0}
   .pubschool .bcard p+p{margin-top:12px}
@@ -564,15 +574,19 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
     <p class="sec-sub">Every applicant at your school, in one place. Sample data shown.</p>
     <div class="shots">
       <figure class="shot reveal">
-        <img src="img/portal-applicant-list.png" width="1227" height="1244" loading="lazy" decoding="async" alt="School portal applicant list for a sample school, marked Demo data. Each row shows a student's grade, school status, award status, prior-year award, sibling tag, income bracket, and the school's recommendation.">
-        <figcaption>Priority details on every row: prior-year award, sibling, and income bracket.</figcaption>
+        <a class="shot-open" href="img/portal-student-detail.png" aria-label="Open full-size image: school portal student detail"><img src="img/portal-student-detail.png" width="1600" height="868" loading="lazy" decoding="async" alt="School portal student detail panel for a sample student, marked Demo data, with award details and the choices Recommend, Recommend with Reservations, and Do Not Recommend, plus a recommended amount."></a>
+        <figcaption>Recommend, recommend with reservations, or do not recommend. The power is in your hands.</figcaption>
       </figure>
       <figure class="shot reveal">
-        <img src="img/portal-student-detail.png" width="1600" height="868" loading="lazy" decoding="async" alt="School portal student detail panel for a sample student, marked Demo data, with award details and the choices Recommend, Recommend with Reservations, and Do Not Recommend, plus a recommended amount.">
-        <figcaption>Recommend, recommend with reservations, or do not recommend. The power is in your hands.</figcaption>
+        <a class="shot-open" href="img/portal-applicant-list.png" aria-label="Open full-size image: school portal applicant list"><img src="img/portal-applicant-list.png" width="1227" height="1244" loading="lazy" decoding="async" alt="School portal applicant list for a sample school, marked Demo data. Each row shows a student's grade, school status, award status, prior-year award, sibling tag, income bracket, and the school's recommendation."></a>
+        <figcaption>Priority details on every row: prior-year award, sibling, and income bracket.</figcaption>
       </figure>
     </div>
   </div>
+  <dialog class="lightbox" id="lightbox" aria-label="Full-size image">
+    <button type="button" class="lightbox-close" aria-label="Close image">&times;</button>
+    <img alt="">
+  </dialog>
 </section>
 
 <section class="endow">
@@ -826,6 +840,29 @@ document.addEventListener('DOMContentLoaded',function(){
   },{threshold:0.12});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 });
+</script>
+<script>
+// Portal screenshots: open the full-size image in a dialog. Without script,
+// or without dialog support, the link simply opens the image itself.
+(function(){
+  var box = document.getElementById('lightbox');
+  if (!box || typeof box.showModal !== 'function') return;
+  var big = box.querySelector('img'), closeBtn = box.querySelector('.lightbox-close'), opener = null;
+  document.querySelectorAll('#portal .shot-open').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var img = a.querySelector('img');
+      opener = a;
+      big.src = a.getAttribute('href');
+      big.alt = img.alt;
+      box.showModal();
+      closeBtn.focus();
+    });
+  });
+  // A tap anywhere, on the image or the backdrop, closes it; so do the button and Esc.
+  box.addEventListener('click', function(){ box.close(); });
+  box.addEventListener('close', function(){ big.removeAttribute('src'); if (opener) opener.focus(); });
+})();
 </script>
 </body>
 </html>
