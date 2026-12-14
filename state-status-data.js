@@ -206,6 +206,16 @@
        dated by the article); FOX 32 Chicago (IL, Dec. 4, the office and
        Comptroller Mendoza dated by the article); WHYY (DE, Rep. McBride,
        dated by the article); Maui Now (HI, Sen. Hirono's Dec. 5 video).
+     - 2026-12-14 additions (IRS list unchanged, as of Dec. 8): CT Mirror (CT,
+       Dec. 11; Lamont's office and the Republican leaders, dated by the
+       article); Fox News Digital via AOL (CO, NM, Dec. 8; Polis, Weiser's
+       and Haaland's spokespeople, dated by the article); MASSterList (MA,
+       Rep. Gordon, dated by the article); News 12 Connecticut (AZ, Dec. 11,
+       Hobbs "told reporters this week", worded as a report); KARK via AOL
+       (AR, Dec. 8 SGO portal); WNEG / Georgia Department of Education (GA,
+       Dec. 8 SGO portal); Nebraska Department of Revenue (NE, SGO
+       applications from Nov. 16); New York Governor's release (NY, Nov. 16
+       SGO applications), found by web search.
      - Wikipedia, "List of current United States governors."
      Each update's url is the source Ballotpedia cites for that event (the
      Virginia release's own URL is dead, so a news report of it stands in).
@@ -300,6 +310,11 @@
       },
       "updates": [
         {
+          "date": "2026-12-08",
+          "text": "The Arkansas Department of Education opens an online portal for scholarship granting organizations to apply; Gov. Sanders says the program is “opening even more doors for Arkansas students.” The state will submit its approved list to the IRS by Feb. 15, 2027.",
+          "url": "https://www.aol.com/articles/arkansas-launches-portal-nonprofits-join-174358000.html"
+        },
+        {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
@@ -321,6 +336,11 @@
         "url": "https://azdor.gov/tax-credits/credits-contributions-certified-school-tuition-organizations"
       },
       "updates": [
+        {
+          "date": "2026-12-11",
+          "text": "News 12 Connecticut reports Gov. Hobbs told reporters this week: “I don’t want to be a test case for something that’s experimental and has not a lot of guardrails.”",
+          "url": "https://connecticut.news12.com/a-new-tax-credit-could-mean-millions-for-scholarships-why-teachers-and-school-boards-want-ct-to-opt-out"
+        },
         {
           "date": "2026-12-02",
           "text": "The White House names Gov. Hobbs among six “Democrat governors” who have “outright rejected” the program.",
@@ -398,6 +418,16 @@
       "irsListedBy": true,
       "updates": [
         {
+          "date": "2026-12-08",
+          "text": "Gov. Polis tells Fox News Digital the credit “provides an additional tax incentive for donors to give to nonprofits supporting kids.”",
+          "url": "https://www.aol.com/articles/trump-education-tax-credit-bipartisan-130040000.html"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Gov.-elect Phil Weiser’s spokesperson says “the governor-elect’s position on opting out from the program remains unchanged.”",
+          "url": "https://www.aol.com/articles/trump-education-tax-credit-bipartisan-130040000.html"
+        },
+        {
           "date": "2026-10-20",
           "text": "Gov. Polis tells NPR that opting in was “an obvious decision”: “Of course I want Colorado kids to be the beneficiaries of that.”",
           "url": "https://www.npr.org/2026/10/20/nx-s1-5979065/public-school-private-school-federal-voucher-scholarship-democrats"
@@ -434,6 +464,16 @@
       "verified": true,
       "currentGovernor": "Ned Lamont",
       "updates": [
+        {
+          "date": "2026-12-11",
+          "text": "Gov. Lamont’s communications director says he “appreciates the input of the many stakeholders who have reached out on this topic, and he will announce a decision soon.”",
+          "url": "https://ctmirror.org/2026/12/11/ct-gop-leaders-want-lamont-to-opt-into-federal-scholarship-tax-credit/"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "CT Mirror reports House Minority Leader Vincent Candelora (R) and State Sen. Eric Berthel (R) urged Gov. Lamont this week to opt in before the Jan. 1 deadline.",
+          "url": "https://ctmirror.org/2026/12/11/ct-gop-leaders-want-lamont-to-opt-into-federal-scholarship-tax-credit/"
+        },
         {
           "date": "2026-10-22",
           "text": "Gov. Lamont and four other Democratic governors write to Treasury Secretary Bessent asking for more guidance before they decide whether to opt in for 2027.",
@@ -517,6 +557,11 @@
         "url": "https://dor.georgia.gov/qualified-education-expense-tax-credit-0"
       },
       "updates": [
+        {
+          "date": "2026-12-08",
+          "text": "The Georgia Department of Education opens its registration portal for scholarship granting organizations.",
+          "url": "https://wnegradio.com/sgo-registration-portal-open-for-federal-scholarship-tax-credit/"
+        },
         {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
@@ -777,6 +822,11 @@
       "verified": true,
       "currentGovernor": "Maura Healey",
       "updates": [
+        {
+          "date": "2026-12-11",
+          "text": "State Rep. Ken Gordon (D), House chair of the Education Committee, says he is “just against the type of school choice that it would create.”",
+          "url": "https://massterlist.com/p/pressure-mounts-as-deadline-nears-for-gov-healey-s-education-tax-credit-decision"
+        },
         {
           "date": "2026-12-08",
           "text": "Gov. Healey says “I’m still evaluating” and that she will make a decision by the January deadline.",
@@ -1063,6 +1113,11 @@
       "irsListedBy": true,
       "updates": [
         {
+          "date": "2026-11-16",
+          "text": "The Nebraska Department of Revenue opens applications for the state’s 2027 list of scholarship granting organizations, due by Jan. 15, 2027.",
+          "url": "https://revenue.nebraska.gov/node/1559"
+        },
+        {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
@@ -1154,6 +1209,11 @@
       "irsListed": "2026-11-13",
       "updates": [
         {
+          "date": "2026-12-08",
+          "text": "Gov.-elect Deb Haaland’s spokesperson says “the Governor-elect is reviewing the policy.”",
+          "url": "https://www.aol.com/articles/trump-education-tax-credit-bipartisan-130040000.html"
+        },
+        {
           "date": "2026-11-13",
           "text": "Added to the IRS list of participating states.",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
@@ -1217,6 +1277,11 @@
           "date": "2026-12-08",
           "text": "Added to the IRS list of participating states.",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
+        {
+          "date": "2026-11-16",
+          "text": "Gov. Hochul opens New York’s application for scholarship granting organizations; organizations are encouraged to apply by Dec. 31.",
+          "url": "https://governor.ny.gov/news/governor-hochul-announces-applications-now-open-federal-tax-credit-program-drive-resources-new"
         },
         {
           "date": "2026-11-09",
@@ -1790,7 +1855,7 @@
      was last reviewed and changed -- every update PR sets it to its run
      date, so it goes live when that PR is merged. Don't bump it on a run
      that changed nothing. */
-  window.SS_UPDATED = '2026-12-10';
+  window.SS_UPDATED = '2026-12-14';
 
   /* Statuses Scholar Street has set by hand. publish_state_pr.py holds any
      scheduled run that changes one; only a person can lift an override. */
