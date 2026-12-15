@@ -243,7 +243,9 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
 
 
 .d-frame-wrap{padding:56px 0 76px}
-.d-frame-inner{max-width:1000px;margin:0 auto;padding:0 24px}
+/* Wide enough that the embedded form keeps its two columns (form beside the
+   tax-credit card) on desktop; the frame itself is width:100% of this box. */
+.d-frame-inner{max-width:1180px;margin:0 auto;padding:0 24px}
 #donateFrame{width:100%;border:none;display:block;min-height:1450px;
   background:transparent;overflow:hidden}
 .d-fallback{max-width:620px;margin:0 auto;text-align:center;background:#fff;
