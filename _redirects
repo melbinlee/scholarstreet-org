@@ -43,10 +43,10 @@
 # would keep sending people to the old destination after it is updated.
 # To repoint a school, edit its destination here and push.
 #
-# Rocky Mountain Christian Academy: points to the Steward School demo for now
-# (2026-11-23); replace with RMCA's own giving page when it exists.
-/give/rocky-mountain-christian-academy   https://deploy-preview-59--scholarship-insights.netlify.app/give/steward-school  302!
-/give/rocky-mountain-christian-academy/  https://deploy-preview-59--scholarship-insights.netlify.app/give/steward-school  302!
+# Rocky Mountain Christian Academy: points to the main Scholar Street donate
+# page for now (2026-12-16); replace with RMCA's own giving page when it exists.
+/give/rocky-mountain-christian-academy   /donate.html  302!
+/give/rocky-mountain-christian-academy/  /donate.html  302!
 
 # Netlify serves every page at its extensionless path with a 200, and that
 # copy carries the same canonical tag as the .html page. Search Console showed
