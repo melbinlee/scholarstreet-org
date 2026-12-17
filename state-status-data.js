@@ -198,6 +198,24 @@
        decision to keep it opted-in while on the IRS list. Its opt-in date,
        opt-in governor and IRS listing stay as history. SS_STATUS_OVERRIDES
        holds the status, so a scheduled run cannot change it.
+     - 2026-12-10 additions: IRS list as of Dec. 8, 2026 (32 states) adds
+       New York, so irsListed is set; Jonathan Kreiss-Tomkins sworn in as
+       Alaska's governor Dec. 7 (Anchorage Daily News); Boston Globe (MA,
+       Healey "told reporters Tuesday" = Dec. 8); Jewish Insider (MD, a
+       spokesperson "on Tuesday" = Dec. 8); WITF (PA, Dec. 10, the office
+       dated by the article); FOX 32 Chicago (IL, Dec. 4, the office and
+       Comptroller Mendoza dated by the article); WHYY (DE, Rep. McBride,
+       dated by the article); Maui Now (HI, Sen. Hirono's Dec. 5 video).
+     - 2026-12-14 additions (IRS list unchanged, as of Dec. 8): CT Mirror (CT,
+       Dec. 11; Lamont's office and the Republican leaders, dated by the
+       article); Fox News Digital via AOL (CO, NM, Dec. 8; Polis, Weiser's
+       and Haaland's spokespeople, dated by the article); MASSterList (MA,
+       Rep. Gordon, dated by the article); News 12 Connecticut (AZ, Dec. 11,
+       Hobbs "told reporters this week", worded as a report); KARK via AOL
+       (AR, Dec. 8 SGO portal); WNEG / Georgia Department of Education (GA,
+       Dec. 8 SGO portal); Nebraska Department of Revenue (NE, SGO
+       applications from Nov. 16); New York Governor's release (NY, Nov. 16
+       SGO applications), found by web search.
      - Wikipedia, "List of current United States governors."
      Each update's url is the source Ballotpedia cites for that event (the
      Virginia release's own URL is dead, so a news report of it stands in).
@@ -230,7 +248,7 @@
     "AK": {
       "status": "opted-in",
       "verified": true,
-      "currentGovernor": "Mike Dunleavy",
+      "currentGovernor": "Jonathan Kreiss-Tomkins",
       "optInGovernor": "Mike Dunleavy",
       "irsListed": "2026-03-17",
       "irsListedBy": true,
@@ -292,6 +310,11 @@
       },
       "updates": [
         {
+          "date": "2026-12-08",
+          "text": "The Arkansas Department of Education opens an online portal for scholarship granting organizations to apply; Gov. Sanders says the program is “opening even more doors for Arkansas students.” The state will submit its approved list to the IRS by Feb. 15, 2027.",
+          "url": "https://www.aol.com/articles/arkansas-launches-portal-nonprofits-join-174358000.html"
+        },
+        {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
@@ -313,6 +336,11 @@
         "url": "https://azdor.gov/tax-credits/credits-contributions-certified-school-tuition-organizations"
       },
       "updates": [
+        {
+          "date": "2026-12-11",
+          "text": "News 12 Connecticut reports Gov. Hobbs told reporters this week: “I don’t want to be a test case for something that’s experimental and has not a lot of guardrails.”",
+          "url": "https://connecticut.news12.com/a-new-tax-credit-could-mean-millions-for-scholarships-why-teachers-and-school-boards-want-ct-to-opt-out"
+        },
         {
           "date": "2026-12-02",
           "text": "The White House names Gov. Hobbs among six “Democrat governors” who have “outright rejected” the program.",
@@ -390,6 +418,16 @@
       "irsListedBy": true,
       "updates": [
         {
+          "date": "2026-12-08",
+          "text": "Gov. Polis tells Fox News Digital the credit “provides an additional tax incentive for donors to give to nonprofits supporting kids.”",
+          "url": "https://www.aol.com/articles/trump-education-tax-credit-bipartisan-130040000.html"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Gov.-elect Phil Weiser’s spokesperson says “the governor-elect’s position on opting out from the program remains unchanged.”",
+          "url": "https://www.aol.com/articles/trump-education-tax-credit-bipartisan-130040000.html"
+        },
+        {
           "date": "2026-10-20",
           "text": "Gov. Polis tells NPR that opting in was “an obvious decision”: “Of course I want Colorado kids to be the beneficiaries of that.”",
           "url": "https://www.npr.org/2026/10/20/nx-s1-5979065/public-school-private-school-federal-voucher-scholarship-democrats"
@@ -427,6 +465,16 @@
       "currentGovernor": "Ned Lamont",
       "updates": [
         {
+          "date": "2026-12-11",
+          "text": "Gov. Lamont’s communications director says he “appreciates the input of the many stakeholders who have reached out on this topic, and he will announce a decision soon.”",
+          "url": "https://ctmirror.org/2026/12/11/ct-gop-leaders-want-lamont-to-opt-into-federal-scholarship-tax-credit/"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "CT Mirror reports House Minority Leader Vincent Candelora (R) and State Sen. Eric Berthel (R) urged Gov. Lamont this week to opt in before the Jan. 1 deadline.",
+          "url": "https://ctmirror.org/2026/12/11/ct-gop-leaders-want-lamont-to-opt-into-federal-scholarship-tax-credit/"
+        },
+        {
           "date": "2026-10-22",
           "text": "Gov. Lamont and four other Democratic governors write to Treasury Secretary Bessent asking for more guidance before they decide whether to opt in for 2027.",
           "url": "https://epe.brightspotcdn.com/b6/8f/28d4b31b40859dbedd995b9a3f04/ftsc-letter.pdf"
@@ -448,6 +496,11 @@
       "verified": true,
       "currentGovernor": "Matt Meyer",
       "updates": [
+        {
+          "date": "2026-12-09",
+          "text": "U.S. Rep. Sarah McBride says she opposes the program but “The governor has to make what he believes to be the best decision.”",
+          "url": "https://whyy.org/articles/trump-scholarship-program-delaware-public-schools/"
+        },
         {
           "date": "2026-11-13",
           "text": "Gov. Meyer’s office says it is reviewing the Treasury guidelines and “will have a decision when our internal deliberation is completed.”",
@@ -505,6 +558,11 @@
       },
       "updates": [
         {
+          "date": "2026-12-08",
+          "text": "The Georgia Department of Education opens its registration portal for scholarship granting organizations.",
+          "url": "https://wnegradio.com/sgo-registration-portal-open-for-federal-scholarship-tax-credit/"
+        },
+        {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
@@ -521,6 +579,11 @@
       "verified": true,
       "currentGovernor": "Josh Green",
       "updates": [
+        {
+          "date": "2026-12-05",
+          "text": "U.S. Sen. Mazie Hirono opposes the program ahead of the Jan. 1 deadline: “Taxpayer dollars should go towards public education, not private schools who can pick and choose the students they serve.”",
+          "url": "https://mauinow.com/2026/12/05/hirono-opposes-private-school-voucher-program-saying-it-will-divert-dollars-away-from-public-education/"
+        },
         {
           "date": "2026-11-30",
           "text": "Gov. Green’s office says he “is meeting with groups on all sides of this issue” and “will make a decision before the end of the year.”",
@@ -608,6 +671,16 @@
       "verified": true,
       "currentGovernor": "JB Pritzker",
       "updates": [
+        {
+          "date": "2026-12-04",
+          "text": "Answering Cardinal Cupich’s criticism, Gov. Pritzker’s office says he “was grateful to speak with the Cardinal and hear his perspective while giving thoughtful consideration to this decision.”",
+          "url": "https://www.fox32chicago.com/news/illinois-decision-opt-out-federal-scholarship-tax-credit-program-sparks-debate"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "State Comptroller Susana Mendoza disagrees with the governor, saying “turning down readily available, annual new funding places our kids’ education in real jeopardy.”",
+          "url": "https://www.fox32chicago.com/news/illinois-decision-opt-out-federal-scholarship-tax-credit-program-sparks-debate"
+        },
         {
           "date": "2026-12-02",
           "text": "The White House names Gov. Pritzker among six “Democrat governors” who have “outright rejected” the program.",
@@ -750,6 +823,16 @@
       "currentGovernor": "Maura Healey",
       "updates": [
         {
+          "date": "2026-12-11",
+          "text": "State Rep. Ken Gordon (D), House chair of the Education Committee, says he is “just against the type of school choice that it would create.”",
+          "url": "https://massterlist.com/p/pressure-mounts-as-deadline-nears-for-gov-healey-s-education-tax-credit-decision"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Gov. Healey says “I’m still evaluating” and that she will make a decision by the January deadline.",
+          "url": "https://www.bostonglobe.com/2026/12/09/newsletters/healey-scholarship-tax-credit-decision-the-scrum/"
+        },
+        {
           "date": "2026-10-22",
           "text": "Gov. Healey and four other Democratic governors write to Treasury Secretary Bessent asking for more guidance before they decide whether to opt in for 2027.",
           "url": "https://epe.brightspotcdn.com/b6/8f/28d4b31b40859dbedd995b9a3f04/ftsc-letter.pdf"
@@ -786,6 +869,11 @@
       "verified": true,
       "currentGovernor": "Wes Moore",
       "updates": [
+        {
+          "date": "2026-12-08",
+          "text": "Gov. Moore’s spokesperson tells Jewish Insider there is no update on whether Maryland will take part.",
+          "url": "https://jewishinsider.com/2026/12/maryland-jewish-leaders-wes-moore-federal-education-tax-credit/"
+        },
         {
           "date": "2026-12-04",
           "text": "Gov. Moore says “I’m very clear I never want to leave money on the table when it comes to kids,” adding, “I also like to know what I’m signing up for.”",
@@ -1025,6 +1113,11 @@
       "irsListedBy": true,
       "updates": [
         {
+          "date": "2026-11-16",
+          "text": "The Nebraska Department of Revenue opens applications for the state’s 2027 list of scholarship granting organizations, due by Jan. 15, 2027.",
+          "url": "https://revenue.nebraska.gov/node/1559"
+        },
+        {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
@@ -1116,6 +1209,11 @@
       "irsListed": "2026-11-13",
       "updates": [
         {
+          "date": "2026-12-08",
+          "text": "Gov.-elect Deb Haaland’s spokesperson says “the Governor-elect is reviewing the policy.”",
+          "url": "https://www.aol.com/articles/trump-education-tax-credit-bipartisan-130040000.html"
+        },
+        {
           "date": "2026-11-13",
           "text": "Added to the IRS list of participating states.",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
@@ -1173,7 +1271,18 @@
       "currentGovernor": "Kathy Hochul",
       "optInDate": "2026-10-09",
       "optInGovernor": "Kathy Hochul",
+      "irsListed": "2026-12-08",
       "updates": [
+        {
+          "date": "2026-12-08",
+          "text": "Added to the IRS list of participating states.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
+        {
+          "date": "2026-11-16",
+          "text": "Gov. Hochul opens New York’s application for scholarship granting organizations; organizations are encouraged to apply by Dec. 31.",
+          "url": "https://governor.ny.gov/news/governor-hochul-announces-applications-now-open-federal-tax-credit-program-drive-resources-new"
+        },
         {
           "date": "2026-11-09",
           "text": "State Sen. John Liu introduces S10734, which would make the Board of Regents the only body that can opt New York in, starting with the 2028 tax year.",
@@ -1317,6 +1426,11 @@
         "url": "https://www.pa.gov/agencies/revenue/business-tax-credits-and-economic-development-programs/business-tax-credits-and-incentives/educational-tax-credits"
       },
       "updates": [
+        {
+          "date": "2026-12-10",
+          "text": "WITF reports Gov. Shapiro’s office would not say when he will decide, saying he has prioritized “more money for public education and universal free school breakfast.”",
+          "url": "https://www.witf.org/2026/12/10/shapiro-faces-deadline-to-decide-on-trumps-school-choice-tax-credit/"
+        },
         {
           "date": "2026-12-06",
           "text": "The Philadelphia Inquirer reports Gov. Shapiro has not decided; his spokesperson says the decision will be guided “solely by what is best for Pennsylvania’s students and schools.”",
@@ -1741,7 +1855,7 @@
      was last reviewed and changed -- every update PR sets it to its run
      date, so it goes live when that PR is merged. Don't bump it on a run
      that changed nothing. */
-  window.SS_UPDATED = '2026-12-07';
+  window.SS_UPDATED = '2026-12-14';
 
   /* Statuses Scholar Street has set by hand. publish_state_pr.py holds any
      scheduled run that changes one; only a person can lift an override. */
@@ -1774,6 +1888,7 @@
     "Jeff Landry": "https://gov.louisiana.gov/",
     "Jim Pillen": "https://governor.nebraska.gov/",
     "Joe Lombardo": "https://www.gov.nv.gov/",
+    "Jonathan Kreiss-Tomkins": "https://gov.alaska.gov/",
     "Josh Green": "https://governor.hawaii.gov/",
     "Josh Shapiro": "https://www.pa.gov/governor",
     "Josh Stein": "https://governor.nc.gov/",
