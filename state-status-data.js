@@ -216,6 +216,16 @@
        Dec. 8 SGO portal); Nebraska Department of Revenue (NE, SGO
        applications from Nov. 16); New York Governor's release (NY, Nov. 16
        SGO applications), found by web search.
+     - 2026-12-17 additions (IRS list unchanged, as of Dec. 8): Pennsylvania
+       Governor's release (PA, Dec. 15; Shapiro announces Pennsylvania will
+       participate for 2027, so optInDate is set for the formal announcement;
+       PA stays pending-warm until it is on the IRS list); PA Senate
+       Republicans and Democrats (Ward, Williams) and Tri-State Alert
+       (Topper "Tuesday"), all Dec. 15; Philadelphia Inquirer (NJ, Sherrill's
+       spokesperson "said Tuesday" = Dec. 15); WBUR (MA, Healey on Morning
+       Edition, aired Dec. 15) and Eagle-Tribune (MA, a spokesperson "said
+       Tuesday" = Dec. 15); News 12 Connecticut (CT, Dec. 16, dated by the
+       article); Michigan House Republicans (MI, Rep. Kelly, Dec. 16).
      - Wikipedia, "List of current United States governors."
      Each update's url is the source Ballotpedia cites for that event (the
      Virginia release's own URL is dead, so a news report of it stands in).
@@ -464,6 +474,11 @@
       "verified": true,
       "currentGovernor": "Ned Lamont",
       "updates": [
+        {
+          "date": "2026-12-16",
+          "text": "News 12 Connecticut reports Gov. Lamont has said he could make his decision by Friday.",
+          "url": "https://connecticut.news12.com/2026/12/16/gov-lamonts-decision-on-federal-tax-credit-for-student-scholarships-to-come-friday/1MblgQpcd2WO2SuU2BoK1E"
+        },
         {
           "date": "2026-12-11",
           "text": "Gov. Lamont’s communications director says he “appreciates the input of the many stakeholders who have reached out on this topic, and he will announce a decision soon.”",
@@ -823,6 +838,16 @@
       "currentGovernor": "Maura Healey",
       "updates": [
         {
+          "date": "2026-12-15",
+          "text": "Gov. Healey tells WBUR she is getting closer to a decision after receiving new “clarification” on the program’s rules from the federal government.",
+          "url": "https://www.wbur.org/news/2026/12/15/healey-education-freedom-mariano-legislature"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Gov. Healey’s office says she has not yet decided: “This decision has significant implications for Massachusetts students and schools, and we are carefully evaluating the available information ahead of the January deadline.”",
+          "url": "https://www.eagletribune.com/news/boston/healey-pressured-to-opt-into-tax-credit-program/article_2d6ffaa9-3aa1-4d20-b5cf-0d56f59084dd.html"
+        },
+        {
           "date": "2026-12-11",
           "text": "State Rep. Ken Gordon (D), House chair of the Education Committee, says he is “just against the type of school choice that it would create.”",
           "url": "https://massterlist.com/p/pressure-mounts-as-deadline-nears-for-gov-healey-s-education-tax-credit-decision"
@@ -923,6 +948,11 @@
       "verified": true,
       "currentGovernor": "Gretchen Whitmer",
       "updates": [
+        {
+          "date": "2026-12-16",
+          "text": "State Rep. Tim Kelly (R) holds a press conference urging Gov. Whitmer to opt Michigan in before she leaves office.",
+          "url": "https://gophouse.org/posts/rep-kelly-urges-whitmer-and-the-michigan-office-of-the-child-advocate-to-act-on-federal-education-investment-opportunities"
+        },
         {
           "date": "2026-11-20",
           "text": "Gov. Whitmer says “opting in, at this juncture, I don’t know makes a whole lot of sense for us,” and that she doesn’t know “that it’s appropriate for me to obligate the next administration.”",
@@ -1158,6 +1188,11 @@
       "verified": true,
       "currentGovernor": "Mikie Sherrill",
       "updates": [
+        {
+          "date": "2026-12-15",
+          "text": "Gov. Sherrill’s spokesperson says she has not yet made a decision but “remains committed to ensuring every child in New Jersey has access to a high-quality education and the opportunities they need to succeed.”",
+          "url": "https://www.inquirer.com/education/josh-shapiro-school-choice-tax-credit-donald-trump-opt-in-20261215.html"
+        },
         {
           "date": "2026-11-10",
           "text": "State Sens. Vin Gopal (D) and Declan O’Scanlon (R) say New Jersey should opt in; State Sen. Shirley Turner (D) says Gov. Sherrill should not.",
@@ -1420,12 +1455,34 @@
       "status": "pending-warm",
       "verified": true,
       "currentGovernor": "Josh Shapiro",
+      "optInDate": "2026-12-15",
+      "optInGovernor": "Josh Shapiro",
       "credit": {
         "name": "EITC and OSTC",
         "detail": "Educational Improvement and Opportunity Scholarship credits · business donors",
         "url": "https://www.pa.gov/agencies/revenue/business-tax-credits-and-economic-development-programs/business-tax-credits-and-incentives/educational-tax-credits"
       },
       "updates": [
+        {
+          "date": "2026-12-15",
+          "text": "Gov. Shapiro announces Pennsylvania will participate in the program for 2027: “As Governor, I am required to decide whether to opt into the federal FSTC program before the end of the year.”",
+          "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-admin--announces-pa-participation-in-fed--scholarship-ta"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Senate President Pro Tempore Kim Ward (R) calls Gov. Shapiro’s decision “a win for Pennsylvania students.”",
+          "url": "https://www.pasenategop.com/news/senate-president-pro-tempore-kim-ward-statement-pennsylvania-opts-into-the-federal-scholarship-tax-credit/"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "State House Minority Leader Jesse Topper (R) applauds the decision: “Gov. Shapiro is helping to guarantee the future educational success of more Pennsylvania students.”",
+          "url": "https://www.tristatealert.com/topper-applauds-decision-to-opt-in-to-federal-school-choice-program"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "State Sen. Lindsey Williams (D), Democratic chair of the Senate Education Committee, says “I am deeply disappointed in Governor Shapiro’s decision.”",
+          "url": "https://pasenate.com/senator-lindsey-m-williams-releases-statement-on-shaprio-decision-to-opt-into-trump-voucher-scheme/"
+        },
         {
           "date": "2026-12-10",
           "text": "WITF reports Gov. Shapiro’s office would not say when he will decide, saying he has prioritized “more money for public education and universal free school breakfast.”",
@@ -1855,7 +1912,7 @@
      was last reviewed and changed -- every update PR sets it to its run
      date, so it goes live when that PR is merged. Don't bump it on a run
      that changed nothing. */
-  window.SS_UPDATED = '2026-12-14';
+  window.SS_UPDATED = '2026-12-17';
 
   /* Statuses Scholar Street has set by hand. publish_state_pr.py holds any
      scheduled run that changes one; only a person can lift an override. */
