@@ -375,25 +375,35 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
   @media(max-width:760px){.nocost .wrap{flex-direction:column;align-items:flex-start;gap:12px}.glance{max-width:none;margin-left:0}}
   .cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
   /* school portal screenshots: full images, never cropped, so the Demo data label stays visible */
-  /* one full-width row each: the student detail is the hero, the applicant list sits below */
+  /* one row each: the applicants overview at full width, the tall student review centered at its own size */
   .shots{display:grid;grid-template-columns:1fr;gap:28px;max-width:1100px;margin:0 auto}
   .shot{margin:0;background:#fff;border:1px solid var(--hair);border-radius:var(--radius);padding:12px;box-shadow:0 10px 28px rgba(16,38,64,.08)}
   .shot-open{display:block;border-radius:6px;cursor:zoom-in}
   .shot-open:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   .shot img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--hair)}
   .shot figcaption{color:var(--text-mid);font-size:.95rem;padding:12px 4px 2px}
+  .shot-tall{width:100%;max-width:557px;margin:0 auto}
+  .demo-tag{display:inline-block;margin:0 0 10px;padding:3px 10px;border-radius:999px;background:#7d6120;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
   @media(max-width:520px){.shot{padding:0;border:0;background:none;box-shadow:none}.shot figcaption{padding:10px 0 0}}
   /* lightbox: native dialog, so Esc and focus handling come from the browser */
   .lightbox{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
   .lightbox::backdrop{background:rgba(10,22,38,.88)}
   .lightbox[open]{display:flex;align-items:center;justify-content:center}
   .lightbox img{max-width:96vw;max-height:92vh;width:auto;height:auto;border-radius:6px;background:#fff;cursor:zoom-out}
+  .lightbox[open]{overflow:auto;align-items:safe center}
+  .lightbox img[src*="student-review"]{max-height:none} /* tall image scrolls instead of shrinking */
   .lightbox-close{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:1.6rem;line-height:1;cursor:pointer}
   .lightbox-close:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   /* public school partnerships: sits directly under the Customized to you banner */
   .pubschool{padding-top:0}
+  .pubschool .sec-title{margin-bottom:22px}
   .pubschool .bcard p+p{margin-top:12px}
   .pubschool .bcard .btn-gold{margin-top:22px}
+  .pubschool .bcard .lead-in{font-weight:700;color:var(--navy)}
+  .pubschool .bcard ul{margin:8px 0 14px;padding-left:22px;columns:2;column-gap:32px;color:var(--text-mid)}
+  .pubschool .bcard li{margin-bottom:6px;break-inside:avoid}
+  .pubschool .bcard li::marker{color:var(--gold-dk)}
+  @media(max-width:520px){.pubschool .bcard ul{columns:1}}
   .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   @media(max-width:720px){.cards2,.cards3{grid-template-columns:1fr}}
 
@@ -466,7 +476,7 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
     <li><a href="/">Home</a></li>
     <li><a href="impact.html">Impact</a></li>
     <li><a href="platform.html">Our Difference</a></li>
-    <li><a href="partner.html" class="active">Partner With Us</a></li>
+    <li><a href="/partner.html" class="active">Partner With Us</a></li>
     <li><a href="advisors.html">For Advisors</a></li>
     <li><a href="va-eistc.html">VA EISTC</a></li>
     <li><a href="team.html">Our Team</a></li>
@@ -530,11 +540,19 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
 <section class="pubschool" id="public-schools">
   <div class="wrap">
     <h2 class="sec-title serif">Public School Partnerships</h2>
-    <p class="sec-sub">Community-Supported Opportunities for Students</p>
     <div class="bcard">
-      <p>Every community has people who want to make a difference. Public schools and school districts can partner with Scholar Street to give their communities a dedicated way to support scholarships.</p>
-      <p>Each school gets its own giving page and its own fund, at no cost to the school. The page helps schools engage parents, alumni, local businesses, and community supporters. Scholarships help eligible families cover qualified expenses such as tutoring, technology, and other educational needs.</p>
-      <p>Scholar Street manages donations, scholarship applications, eligibility reviews, and award administration, so partners can focus on engaging their communities.</p>
+      <p>Public schools can partner with Scholar Street at no cost and have a designated school fund for scholarships.</p>
+      <p class="lead-in" id="fund-support">Scholarships from your school's fund can help eligible students with qualified expenses such as:</p>
+      <ul aria-labelledby="fund-support">
+        <li>Tutoring</li>
+        <li>Special education services</li>
+        <li>Technology</li>
+        <li>Music and the arts</li>
+        <li>Athletics</li>
+        <li>After-school programs</li>
+        <li>Enrichment programs</li>
+      </ul>
+      <p>Gifts may qualify for the federal Education Freedom Tax Credit (IRC &#167;25F) starting January 1, 2027.</p>
       <a href="team.html?interest=partner-school&amp;from=partner#contact" class="btn-gold">Explore a Partnership</a>
     </div>
   </div>
@@ -575,11 +593,12 @@ footer{background:var(--navy-dk);color:#fff;padding:62px 0 30px}
     <p class="sec-sub">Every applicant at your school, in one place. Sample data shown.</p>
     <div class="shots">
       <figure class="shot reveal">
-        <a class="shot-open" href="img/portal-applicant-list.png" aria-label="Open full-size image: school portal applicant list"><img src="img/portal-applicant-list.png" width="1227" height="1244" loading="lazy" decoding="async" alt="School portal applicant list for a sample school, marked Demo data. Each row shows a student's grade, school status, award status, prior-year award, sibling tag, income bracket, and the school's recommendation."></a>
+        <a class="shot-open" href="assets/partner/portal-applicants-overview.png" aria-label="Open full-size image: school portal applicants overview"><img src="assets/partner/portal-applicants-overview.png" width="1242" height="1202" loading="lazy" decoding="async" alt="School portal applicants page for a sample school, marked Demo data. Boxes at the top show gifts received, available, awarded and disbursed. Below are filters, a Download CSV button, and a table of students with grade, school status, award status, prior-year award, income bracket, recommendation and recommended amount."></a>
         <figcaption>Priority details on every row: prior-year award, sibling, and income bracket.</figcaption>
       </figure>
-      <figure class="shot reveal">
-        <a class="shot-open" href="img/portal-student-detail.png" aria-label="Open full-size image: school portal student detail"><img src="img/portal-student-detail.png" width="1600" height="868" loading="lazy" decoding="async" alt="School portal student detail panel for a sample student, marked Demo data, with award details and the choices Recommend, Recommend with Reservations, and Do Not Recommend, plus a recommended amount."></a>
+      <figure class="shot shot-tall reveal">
+        <span class="demo-tag">Demo data</span>
+        <a class="shot-open" href="assets/partner/portal-student-review.png" aria-label="Open full-size image: school portal student review"><img src="assets/partner/portal-student-review.png" width="531" height="1231" loading="lazy" decoding="async" alt="School portal review panel for a made-up student. It lists award details such as income bracket, amount requested and annual tuition, then the choices Recommend, Recommend with Reservations and Do Not Recommend, a recommended amount, and a note that the SGO makes the final decision."></a>
         <figcaption>Recommend, recommend with reservations, or do not recommend. The power is in your hands.</figcaption>
       </figure>
     </div>
