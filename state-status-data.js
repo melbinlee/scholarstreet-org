@@ -247,6 +247,20 @@
        (VT, Scott's undated radio remarks, worded as a report); MyNorthwest
        (WA, Baumgartner "Friday" = Dec. 18); Washington Legislature (WA, HB
        1120 prefiled Dec. 21).
+     - 2026-12-28 additions: IRS list as of Dec. 28, 2026 (34 states and D.C.)
+       adds Connecticut, which moves to opted-in; New Jersey is not on it yet.
+       Hawaii Governor's release (HI, Dec. 24; will not participate, status
+       unchanged); Portland Press Herald (ME, Pingree "Tuesday" = Dec. 22);
+       Bemidji Pioneer (MN, dated by the article); FYIVT (VT, Scott on WVMT
+       "Wednesday" = Dec. 16, the appearance WCAX reported Dec. 23, and the
+       Attorney General's Nov. 6 letter); Maryland Governor's release (MD, Van
+       Hollen, Dec. 19) and Washington Jewish Week (MD, dated by the article);
+       Save Jersey (NJ, "Tuesday" = Dec. 22), WRNJ Radio and New Jersey Globe
+       (NJ, dated by the articles); Boston Globe (RI, dated by the article);
+       OPB (OR, Oct. 30, dated by the article; found by web search). SGO
+       applications: CT (Dec. 21), OH and TN (Dec. 14), and MS and TX (state
+       pages undated, so dated by eftccredit.com's first report, Dec. 23 and
+       Dec. 10). Nebraska's certified SGO list ("Updated as of 12/23/2026").
      - Wikipedia, "List of current United States governors."
      Each update's url is the source Ballotpedia cites for that event (the
      Virginia release's own URL is dead, so a news report of it stands in).
@@ -521,12 +535,23 @@
       ]
     },
     "CT": {
-      "status": "pending-warm",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Ned Lamont",
       "optInDate": "2026-12-17",
       "optInGovernor": "Ned Lamont",
+      "irsListed": "2026-12-28",
       "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "Added to the IRS list of participating states.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "The Connecticut Department of Revenue Services opens applications for scholarship granting organizations, due Jan. 19, 2027.",
+          "url": "https://portal.ct.gov/drs/fstc/fstc"
+        },
         {
           "date": "2026-12-18",
           "text": "State Sen. Ryan Fazio (R), the 2026 Republican nominee for governor, says Gov. Lamont made “the right call.”",
@@ -672,6 +697,11 @@
       "verified": true,
       "currentGovernor": "Josh Green",
       "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Gov. Green’s office says Hawaii will not participate because the state constitution bars public funds for nonpublic schools: “The current program does not allow Hawaiʻi to participate, but further engagement with the states is important, to create a program that works.”",
+          "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-state-constitution-prohibits-participation-in-education-freedom-tax-credit/"
+        },
         {
           "date": "2026-12-05",
           "text": "U.S. Sen. Mazie Hirono opposes the program ahead of the Jan. 1 deadline: “Taxpayer dollars should go towards public education, not private schools who can pick and choose the students they serve.”",
@@ -983,6 +1013,16 @@
       "currentGovernor": "Wes Moore",
       "updates": [
         {
+          "date": "2026-12-23",
+          "text": "Washington Jewish Week reports State Sen. Shelly Hettleman, Senate chair of the Legislative Jewish Caucus, hopes the administration will “closely monitor participating states and reconsider its decision next year.”",
+          "url": "https://washingtonjewishweek.com/gov-wes-moores-scholarship-tax-credit-decision-draws-praise-criticism/"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "U.S. Sen. Chris Van Hollen (D) backs Gov. Moore’s decision not to opt in: “Public dollars belong in public schools.”",
+          "url": "https://governor.maryland.gov/news/press-releases/what-theyre-saying-state-local-and-education-leaders-applaud-governor-moores-decision-opt"
+        },
+        {
           "date": "2026-12-18",
           "text": "Gov. Moore writes to Treasury Secretary Bessent: “I have decided Maryland will not opt in to the Federal Scholarship Tax Credit for 2027, while keeping the door open to future participation.”",
           "url": "https://foxbaltimore.com/resources/pdf/21b44872-bc30-4465-bcad-f959fd016dc9-12182026FINALGOVLettertoSec.Bessent.pdf"
@@ -1034,6 +1074,11 @@
       "verified": true,
       "currentGovernor": "Janet Mills",
       "updates": [
+        {
+          "date": "2026-12-22",
+          "text": "Gov.-elect Hannah Pingree urges Gov. Mills not to opt in: “If this decision comes to me as governor, my answer will be no.”",
+          "url": "https://www.pressherald.com/2026/12/22/with-deadline-imminent-mills-silent-on-federal-school-voucher-program-decision/"
+        },
         {
           "date": "2026-12-10",
           "text": "Senate Republican Leader Trey Stewart announces a bill that would opt Maine in every year beginning in 2028: “The only question is whether their donations help kids in Aroostook County or kids in New Hampshire.”",
@@ -1109,6 +1154,11 @@
       "currentGovernor": "Tim Walz",
       "updates": [
         {
+          "date": "2026-12-28",
+          "text": "The Bemidji Pioneer reports State Rep. Bidal Duran (R) is calling on the next governor to join the program: “We need Gov.-elect Klobuchar to opt into this.”",
+          "url": "https://www.bemidjipioneer.com/news/local/minnesota-house-2a-rep-bidal-duran-advocates-for-education-freedom-tax-credit"
+        },
+        {
           "date": "2026-12-02",
           "text": "The White House names Gov. Walz among six “Democrat governors” who have “outright rejected” the program.",
           "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
@@ -1149,6 +1199,11 @@
       "irsListed": "2026-03-17",
       "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-12-23",
+          "text": "The Mississippi Department of Revenue is taking applications from scholarship granting organizations, due Jan. 31, 2027.",
+          "url": "https://www.dor.ms.gov/forms-resources/incentives-credits/scholarship-granting-organizations"
+        },
         {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
@@ -1251,6 +1306,11 @@
       "irsListedBy": true,
       "updates": [
         {
+          "date": "2026-12-23",
+          "text": "The Nebraska Department of Revenue’s list of certified scholarship granting organizations for 2027 names eight organizations.",
+          "url": "https://revenue.nebraska.gov/nebraska-federal-scholarship-tax-credit-certified-sgo-list"
+        },
+        {
           "date": "2026-11-16",
           "text": "The Nebraska Department of Revenue opens applications for the state’s 2027 list of scholarship granting organizations, due by Jan. 15, 2027.",
           "url": "https://revenue.nebraska.gov/node/1559"
@@ -1298,6 +1358,21 @@
       "optInDate": "2026-12-21",
       "optInGovernor": "Mikie Sherrill",
       "updates": [
+        {
+          "date": "2026-12-22",
+          "text": "Assemblyman Michael Inganamort (R) says “Governor Sherrill is doing the correct and popular thing.”",
+          "url": "https://savejersey.com/2026/12/njea-blasts-sherrill-as-gop-legislators-applaud-reversal-on-trump-school-choice-program/"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "U.S. Rep. Josh Gottheimer (D) calls the decision to opt in “a win for students and families across our state.”",
+          "url": "https://wrnjradio.com/gov-sherrill-announces-nj-will-join-federal-scholarship-tax-credit-program-in-2027-gottheimer-backs-decision/"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Assemblyman Anthony Angelozzi (D) objects to the program: “I am a firm believer in public schools, and public dollars should be used for public schools.”",
+          "url": "https://newjerseyglobe.com/governor/a-diverse-coalition-backs-sherrills-decision-to-join-federal-scholarship-tax-credit-program/"
+        },
         {
           "date": "2026-12-21",
           "text": "Gov. Sherrill announces New Jersey will participate in the program for 2027 as a pilot, and can decide not to opt in for 2028: “By opting into this program, we can keep more of our tax dollars here at home.”",
@@ -1515,6 +1590,11 @@
       },
       "updates": [
         {
+          "date": "2026-12-14",
+          "text": "The Ohio Attorney General opens a portal for scholarship granting organizations to apply for certification, due Jan. 15, 2027.",
+          "url": "https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/Ohio-Opens-Application-Portal-for-Certification-of"
+        },
+        {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
@@ -1559,6 +1639,11 @@
           "date": "2026-12-02",
           "text": "The White House names Gov. Kotek among six “Democrat governors” who have “outright rejected” the program.",
           "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
+        },
+        {
+          "date": "2026-10-30",
+          "text": "OPB reports Gov. Kotek is “open to maybe considering it” after holding off on the first year, but says “I don’t trust the Trump Administration.”",
+          "url": "https://www.opb.org/article/2026/10/30/oregon-governor-kotek-drazan-education-improvements/"
         },
         {
           "date": "2026-10-02",
@@ -1697,6 +1782,11 @@
       },
       "updates": [
         {
+          "date": "2026-12-18",
+          "text": "The Boston Globe reports Senate President Valarie Lawson (D) is not inclined to let Rhode Island enroll: “It’s just very sketchy to me.”",
+          "url": "https://www.bostonglobe.com/2026/12/18/metro/ri-senate-priorities-doctor-assisted-suicide-uri-medical-school/"
+        },
+        {
           "date": "2026-06-18",
           "text": "In his signing letter, Gov. McKee says he remains “deeply concerned about the program itself,” opposes using it for private school tuition, and would evaluate participating only if funds were limited to uses such as tutoring, transportation and educational technology.",
           "url": "https://files.constantcontact.com/95de6620601/6e5eeac4-bf04-42a1-b8ea-bda95009ee95.pdf"
@@ -1767,6 +1857,11 @@
       "irsListedBy": true,
       "updates": [
         {
+          "date": "2026-12-14",
+          "text": "The Tennessee Department of Education opens applications for scholarship granting organizations, due Jan. 29, 2027.",
+          "url": "https://www.tn.gov/education/news/2026/12/14/tdoe-announces-application-for-nonprofits-interested-in-federal-education-tax-credit-program-.html"
+        },
+        {
           "date": "2026-04-14",
           "text": "SB 2206 enacted, requiring Tennessee to opt in."
         },
@@ -1790,6 +1885,11 @@
       "irsListed": "2026-03-17",
       "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-12-10",
+          "text": "The Texas Education Agency is taking applications from scholarship granting organizations, due Feb. 1, 2027.",
+          "url": "https://tea.texas.gov/families-and-students/texas-scholarship-granting-organizations-sgos"
+        },
         {
           "date": "2026-03-17",
           "text": "On the IRS list of participating states (earliest archived edition).",
@@ -1912,6 +2012,16 @@
           "date": "2026-12-23",
           "text": "WCAX reports Gov. Scott praised the credit in a recent radio appearance: “We’re looking at other ways to get this moving in the right direction, because it’s a win-win.” He has until the end of the year to decide.",
           "url": "https://www.wcax.com/2026/12/23/gov-scott-open-federal-school-choice-tax-credit-vermont-debate-grows/"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Gov. Scott says of opting in, “I think it’s a great idea to do this,” but “the legislature tied our hands a bit on this”; he adds, “You’ll know in the next couple of weeks.”",
+          "url": "https://fyivt.com/attorney-general-told-scott-nov-6-vermont-scholarship-limits-preempted-list-frozen/"
+        },
+        {
+          "date": "2026-11-06",
+          "text": "Attorney General Charity Clark notifies Gov. Scott and legislative leaders that federal rules will preempt Vermont’s limits on scholarship organizations as of Dec. 1.",
+          "url": "https://fyivt.com/images/ago-2026-11-06-3-vsa-24-preemption-notice.pdf"
         },
         {
           "date": "2026-07-10",
@@ -2083,7 +2193,7 @@
      was last reviewed and changed -- every update PR sets it to its run
      date, so it goes live when that PR is merged. Don't bump it on a run
      that changed nothing. */
-  window.SS_UPDATED = '2026-12-24';
+  window.SS_UPDATED = '2026-12-28';
 
   /* Statuses Scholar Street has set by hand. publish_state_pr.py holds any
      scheduled run that changes one; only a person can lift an override. */
