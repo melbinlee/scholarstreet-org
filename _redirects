@@ -56,6 +56,7 @@
 # the rule. scripts/sync_substack.py rebuilds the rules between the markers
 # from every page on disk, the same list as sitemap.xml -- never edit them here.
 # EXTENSIONLESS:START
+/advisors                                     /advisors.html                                     301!
 /apply                                        /apply.html                                        301!
 /donate                                       /donate.html                                       301!
 /families                                     /families.html                                     301!
