@@ -16,6 +16,8 @@
      irsListed        'YYYY-MM-DD' IRS list edition the state first appears in
      irsListedBy      true when that is the earliest archived edition, so the
                       state may have been listed sooner
+     gifts     'yes' or 'no': Scholar Street accepts §25F gifts for the state;
+               null shows "Check back soon"
      credit    { name, detail, url } for a state tax-credit scholarship, or
                null (null means none was found, not that none exists); url
                is optional and may be a page on this site
@@ -32,7 +34,8 @@
     NM: 'New Mexico', NY: 'New York', NC: 'North Carolina', ND: 'North Dakota', OH: 'Ohio',
     OK: 'Oklahoma', OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina',
     SD: 'South Dakota', TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont',
-    VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming'
+    VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming',
+    DC: 'District of Columbia'
   };
 
   /* Researched 2026-09-28; re-verified 2026-09-29 (IRS list unchanged at
@@ -198,6 +201,13 @@
        decision to keep it opted-in while on the IRS list. Its opt-in date,
        opt-in governor and IRS listing stay as history. SS_STATUS_OVERRIDES
        holds the status, so a scheduled run cannot change it.
+     - 2026-12-31 refresh from two sources only: the IRS participating states
+       page for 2027 (as of Dec. 30, 2026: 37 states and DC) and Scholar
+       Street's own state listing records. CT, MI, NJ, PA and VT move to
+       opted-in, DC is added, and NY gets its IRS listing. For these seven,
+       irsListed is the Dec. 30 edition, not the first one they appeared in.
+       Virginia is on the list; its status stays under the Dec. 7 override.
+       No news was reviewed for this refresh.
      - Wikipedia, "List of current United States governors."
      Each update's url is the source Ballotpedia cites for that event (the
      Virginia release's own URL is dead, so a news report of it stands in).
@@ -225,7 +235,9 @@
      Statements of intent are updates, not opt-in dates. optInVia replaces
      optInGovernor where a legislature opted the state in over a veto.
      irsListed is the IRS list edition a state first appears in; irsListedBy
-     means it was already on the earliest archived edition (Mar. 17, 2026). */
+     means the state was already on that edition and may have been listed
+     sooner (the earliest archived edition, Mar. 17, 2026, or for the states
+     added in the Dec. 31 refresh, the Dec. 30, 2026 edition). */
   var KNOWN = {
     "AK": {
       "status": "opted-in",
@@ -422,10 +434,17 @@
       ]
     },
     "CT": {
-      "status": "pending-cold",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Ned Lamont",
+      "irsListed": "2026-12-30",
+      "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "On the IRS list of participating states for 2027, as of Dec. 30, 2026.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
         {
           "date": "2026-10-22",
           "text": "Gov. Lamont and four other Democratic governors write to Treasury Secretary Bessent asking for more guidance before they decide whether to opt in for 2027.",
@@ -440,6 +459,19 @@
           "date": "2026-05-20",
           "text": "Gov. Lamont calls opting in premature until more federal guidance is out.",
           "url": "https://ctmirror.org/2026/05/20/lamont-ct-federal-scholarship-tax-credit-ny-hochul/"
+        }
+      ]
+    },
+    "DC": {
+      "status": "opted-in",
+      "verified": true,
+      "irsListed": "2026-12-30",
+      "irsListedBy": true,
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "On the IRS list of participating states for 2027, as of Dec. 30, 2026.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
         }
       ]
     },
@@ -831,10 +863,17 @@
       ]
     },
     "MI": {
-      "status": "pending-cold",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Gretchen Whitmer",
+      "irsListed": "2026-12-30",
+      "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "On the IRS list of participating states for 2027, as of Dec. 30, 2026.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
         {
           "date": "2026-11-20",
           "text": "Gov. Whitmer says “opting in, at this juncture, I don’t know makes a whole lot of sense for us,” and that she doesn’t know “that it’s appropriate for me to obligate the next administration.”",
@@ -1061,10 +1100,17 @@
       ]
     },
     "NJ": {
-      "status": "pending-cold",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Mikie Sherrill",
+      "irsListed": "2026-12-30",
+      "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "On the IRS list of participating states for 2027, as of Dec. 30, 2026.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
         {
           "date": "2026-11-10",
           "text": "State Sens. Vin Gopal (D) and Declan O’Scanlon (R) say New Jersey should opt in; State Sen. Shirley Turner (D) says Gov. Sherrill should not.",
@@ -1173,7 +1219,14 @@
       "currentGovernor": "Kathy Hochul",
       "optInDate": "2026-10-09",
       "optInGovernor": "Kathy Hochul",
+      "irsListed": "2026-12-30",
+      "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "On the IRS list of participating states for 2027, as of Dec. 30, 2026.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
         {
           "date": "2026-11-09",
           "text": "State Sen. John Liu introduces S10734, which would make the Board of Regents the only body that can opt New York in, starting with the 2028 tax year.",
@@ -1308,7 +1361,7 @@
       ]
     },
     "PA": {
-      "status": "pending-warm",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Josh Shapiro",
       "credit": {
@@ -1316,7 +1369,14 @@
         "detail": "Educational Improvement and Opportunity Scholarship credits · business donors",
         "url": "https://www.pa.gov/agencies/revenue/business-tax-credits-and-economic-development-programs/business-tax-credits-and-incentives/educational-tax-credits"
       },
+      "irsListed": "2026-12-30",
+      "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "On the IRS list of participating states for 2027, as of Dec. 30, 2026.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
         {
           "date": "2026-12-06",
           "text": "The Philadelphia Inquirer reports Gov. Shapiro has not decided; his spokesperson says the decision will be guided “solely by what is best for Pennsylvania’s students and schools.”",
@@ -1582,10 +1642,17 @@
       ]
     },
     "VT": {
-      "status": "pending-cold",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Phil Scott",
+      "irsListed": "2026-12-30",
+      "irsListedBy": true,
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "On the IRS list of participating states for 2027, as of Dec. 30, 2026.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
         {
           "date": "2026-07-10",
           "text": "Gov. Scott says in a statement that his team is awaiting further guidance from Treasury before making a final decision to opt in: “So at this time, we fully intend to, in an effort to make sure Vermont students can benefit from it.”",
@@ -1719,6 +1786,15 @@
     }
   };
 
+  /* Whether Scholar Street is accepting §25F gifts for a state: 'yes' or 'no'.
+     A state left out shows "Check back soon". Set by hand when a state is
+     switched on or off for giving; the scheduled update job never edits it. */
+  var GIFTS = {
+    "CO": "yes", "DC": "yes", "MT": "yes",
+    "AK": "no", "AL": "no", "IN": "no", "NJ": "no", "NY": "no", "PA": "no", "TX": "no",
+    "VA": "no", "WV": "no"
+  };
+
   window.SS_STATES = Object.keys(NAMES).map(function (code) {
     var known = KNOWN[code];
     return {
@@ -1733,7 +1809,8 @@
       irsListed: known ? known.irsListed || null : null,
       irsListedBy: known ? !!known.irsListedBy : false,
       credit: known ? known.credit || null : null,
-      updates: known ? known.updates || [] : []
+      updates: known ? known.updates || [] : [],
+      gifts: GIFTS[code] || null
     };
   });
 
@@ -1741,7 +1818,7 @@
      was last reviewed and changed -- every update PR sets it to its run
      date, so it goes live when that PR is merged. Don't bump it on a run
      that changed nothing. */
-  window.SS_UPDATED = '2026-12-07';
+  window.SS_UPDATED = '2026-12-31';
 
   /* Statuses Scholar Street has set by hand. publish_state_pr.py holds any
      scheduled run that changes one; only a person can lift an override. */
