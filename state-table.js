@@ -80,6 +80,13 @@
       return '<small>Opted in under Gov. ' + esc(s.optInGovernor) + '</small>';
     return '';
   }
+  // Whether Scholar Street takes §25F gifts for the state. Virginia is worded
+  // without "yet"; anything not recorded says so without promising a date.
+  function gifts(s){
+    if(s.gifts === 'yes') return '<strong class="sl-give">Accepting gifts</strong>';
+    if(s.gifts === 'no') return s.code === 'VA' ? 'Not accepting gifts' : 'Not accepting gifts yet';
+    return 'Check back soon';
+  }
   function row(s){
     var st = statusOf(s);
     var badge = '<span class="sl-badge ' + st + '">' +
@@ -104,7 +111,8 @@
       cell('&#167;25F status', badge) +
       cell('Opted in', optIn) +
       cell('Current governor', s.currentGovernor ? governor(s.currentGovernor) + govNote(s) : NA) +
-      cell('On IRS list', dateCell(s.irsListed, s.irsListedBy)) +
+      cell('On IRS list', s.irsListed ? 'Yes' : 'No') +
+      cell('&#167;25F gifts to Scholar Street', gifts(s)) +
       cell('State tax credit', credit) +
       '</tr>';
   }

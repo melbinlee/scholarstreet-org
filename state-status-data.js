@@ -16,6 +16,8 @@
      irsListed        'YYYY-MM-DD' IRS list edition the state first appears in
      irsListedBy      true when that is the earliest archived edition, so the
                       state may have been listed sooner
+     gifts     'yes' or 'no': Scholar Street accepts §25F gifts for the state;
+               null shows "Check back soon"
      credit    { name, detail, url } for a state tax-credit scholarship, or
                null (null means none was found, not that none exists); url
                is optional and may be a page on this site
@@ -32,7 +34,8 @@
     NM: 'New Mexico', NY: 'New York', NC: 'North Carolina', ND: 'North Dakota', OH: 'Ohio',
     OK: 'Oklahoma', OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina',
     SD: 'South Dakota', TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont',
-    VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming'
+    VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming',
+    DC: 'District of Columbia'
   };
 
   /* Researched 2026-09-28; re-verified 2026-09-29 (IRS list unchanged at
@@ -261,6 +264,13 @@
        applications: CT (Dec. 21), OH and TN (Dec. 14), and MS and TX (state
        pages undated, so dated by eftccredit.com's first report, Dec. 23 and
        Dec. 10). Nebraska's certified SGO list ("Updated as of 12/23/2026").
+     - 2026-12-31 additions: IRS list for 2027 as of Dec. 30, 2026 (37 states
+       and DC) adds MI, NJ and VT, so they move to opted-in; DC gets its own
+       row (on the list by the Dec. 22 edition, maybe sooner). Bridge Michigan (MI, Whitmer "on Tuesday" = Dec. 29); VTDigger
+       (VT, Scott's office "Wednesday" = Dec. 30); Virginia Scope (VA, the IRS
+       letter and the reply, "Wednesday" = Dec. 30; status stays under the
+       Dec. 7 override); Carolina Journal (NC, announced Dec. 30); WPRI (RI,
+       the governor-elect, headline and video, dated by the article).
      - Wikipedia, "List of current United States governors."
      Each update's url is the source Ballotpedia cites for that event (the
      Virginia release's own URL is dead, so a news report of it stands in).
@@ -288,7 +298,8 @@
      Statements of intent are updates, not opt-in dates. optInVia replaces
      optInGovernor where a legislature opted the state in over a veto.
      irsListed is the IRS list edition a state first appears in; irsListedBy
-     means it was already on the earliest archived edition (Mar. 17, 2026). */
+     means it was already on the earliest archived edition (Mar. 17, 2026), or,
+     for DC, that it may have been listed before the date shown. */
   var KNOWN = {
     "AK": {
       "status": "opted-in",
@@ -591,6 +602,19 @@
           "date": "2026-05-20",
           "text": "Gov. Lamont calls opting in premature until more federal guidance is out.",
           "url": "https://ctmirror.org/2026/05/20/lamont-ct-federal-scholarship-tax-credit-ny-hochul/"
+        }
+      ]
+    },
+    "DC": {
+      "status": "opted-in",
+      "verified": true,
+      "irsListed": "2026-12-22",
+      "irsListedBy": true,
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "On the IRS list of participating states for 2027, as of Dec. 30, 2026.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
         }
       ]
     },
@@ -1097,10 +1121,23 @@
       ]
     },
     "MI": {
-      "status": "pending-cold",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Gretchen Whitmer",
+      "optInDate": "2026-12-29",
+      "optInGovernor": "Gretchen Whitmer",
+      "irsListed": "2026-12-30",
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "Added to the IRS list of participating states.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Gov. Whitmer says Michigan will opt in, days before leaving office: “While the new federal scholarship tax credit program is not perfect, opting in to this program means we can keep millions of dollars in Michigan to help kids get the resources they deserve.”",
+          "url": "https://bridgemi.com/michigan-education-watch/gov-gretchen-whitmer-opts-michigan-into-federal-tax-credit-scholarship-program/"
+        },
         {
           "date": "2026-12-16",
           "text": "State Rep. Tim Kelly (R) holds a press conference urging Gov. Whitmer to opt Michigan in before she leaves office.",
@@ -1256,6 +1293,11 @@
       "irsListed": "2026-06-22",
       "updates": [
         {
+          "date": "2026-12-30",
+          "text": "The North Carolina State Education Assistance Authority opens applications for scholarship granting organizations; groups have until Feb. 1, 2027 to register.",
+          "url": "https://www.carolinajournal.com/nc-opens-applications-for-scholarship-groups-as-federal-school-choice-tax-credit-takes-effect/"
+        },
+        {
           "date": "2026-06-22",
           "text": "Added to the IRS list of participating states.",
           "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
@@ -1352,12 +1394,18 @@
       ]
     },
     "NJ": {
-      "status": "pending-warm",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Mikie Sherrill",
       "optInDate": "2026-12-21",
       "optInGovernor": "Mikie Sherrill",
+      "irsListed": "2026-12-30",
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "Added to the IRS list of participating states.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
         {
           "date": "2026-12-22",
           "text": "Assemblyman Michael Inganamort (R) says “Governor Sherrill is doing the correct and popular thing.”",
@@ -1782,6 +1830,11 @@
       },
       "updates": [
         {
+          "date": "2026-12-30",
+          "text": "WPRI reports Gov.-elect Foulkes says Rhode Island should opt into the program.",
+          "url": "https://www.newsbreak.com/wpri-12-news-1589977/5099924156036-gov-elect-foulkes-says-ri-should-opt-into-school-choice-tax-credit-program"
+        },
+        {
           "date": "2026-12-18",
           "text": "The Boston Globe reports Senate President Valarie Lawson (D) is not inclined to let Rhode Island enroll: “It’s just very sketchy to me.”",
           "url": "https://www.bostonglobe.com/2026/12/18/metro/ri-senate-priorities-doctor-assisted-suicide-uri-medical-school/"
@@ -1932,6 +1985,16 @@
       },
       "updates": [
         {
+          "date": "2026-12-30",
+          "text": "The IRS acting chief counsel writes to Gov. Spanberger that Virginia “made its choice for 2027” when Gov. Youngkin filed the election, and asks for the state’s list of scholarship granting organizations by Feb. 16.",
+          "url": "https://www.virginiascope.com/irs-tells-spanberger-virginia-is-legally-obligated-to-participate-in-federal-scholarship-program/"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Gov. Spanberger’s spokesperson answers the IRS letter: “the Commonwealth has not opted in.” The office points to an October IRS letter saying Virginia had not completed its election.",
+          "url": "https://www.virginiascope.com/irs-tells-spanberger-virginia-is-legally-obligated-to-participate-in-federal-scholarship-program/"
+        },
+        {
           "date": "2026-12-23",
           "text": "Fox News reports U.S. Education Secretary Linda McMahon has written to Gov. Spanberger urging her to reconsider and join by Jan. 1.",
           "url": "https://www.foxnews.com/media/linda-mcmahon-presses-democratic-governors-arizona-virginia-illinois-join-school-choice-program"
@@ -2004,10 +2067,23 @@
       ]
     },
     "VT": {
-      "status": "pending-cold",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Phil Scott",
+      "optInDate": "2026-12-30",
+      "optInGovernor": "Phil Scott",
+      "irsListed": "2026-12-30",
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "Added to the IRS list of participating states.",
+          "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Gov. Scott’s office announces Vermont has opted in for 2027. It says parts of a state law passed before the federal rules were final still need to be addressed, and that he will work with legislators on it.",
+          "url": "https://vtdigger.org/2026/12/30/phil-scott-opts-vermont-into-trumps-school-choice-tax-credit/"
+        },
         {
           "date": "2026-12-23",
           "text": "WCAX reports Gov. Scott praised the credit in a recent radio appearance: “We’re looking at other ways to get this moving in the right direction, because it’s a win-win.” He has until the end of the year to decide.",
@@ -2171,6 +2247,15 @@
     }
   };
 
+  /* Whether Scholar Street is accepting §25F gifts for a state: 'yes' or 'no'.
+     A state left out shows "Check back soon". Set by hand when a state is
+     switched on or off for giving; the scheduled update job never edits it. */
+  var GIFTS = {
+    "CO": "yes", "DC": "yes", "MT": "yes",
+    "AK": "no", "AL": "no", "IN": "no", "NJ": "no", "NY": "no", "PA": "no",
+    "TX": "no", "VA": "no", "WV": "no"
+  };
+
   window.SS_STATES = Object.keys(NAMES).map(function (code) {
     var known = KNOWN[code];
     return {
@@ -2185,7 +2270,8 @@
       irsListed: known ? known.irsListed || null : null,
       irsListedBy: known ? !!known.irsListedBy : false,
       credit: known ? known.credit || null : null,
-      updates: known ? known.updates || [] : []
+      updates: known ? known.updates || [] : [],
+      gifts: GIFTS[code] || null
     };
   });
 
@@ -2193,7 +2279,7 @@
      was last reviewed and changed -- every update PR sets it to its run
      date, so it goes live when that PR is merged. Don't bump it on a run
      that changed nothing. */
-  window.SS_UPDATED = '2026-12-28';
+  window.SS_UPDATED = '2026-12-31';
 
   /* Statuses Scholar Street has set by hand. publish_state_pr.py holds any
      scheduled run that changes one; only a person can lift an override. */

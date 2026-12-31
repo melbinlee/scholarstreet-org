@@ -105,6 +105,7 @@ STATE_TABLE = """<section class="sl-sec" id="states">
               <th scope="col">Opted in</th>
               <th scope="col">Current governor</th>
               <th scope="col">On IRS list</th>
+              <th scope="col">&#167;25F gifts to Scholar Street</th>
               <th scope="col">State tax credit</th>
             </tr>
           </thead>

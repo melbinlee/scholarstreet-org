@@ -67,6 +67,7 @@
 .sl-gov{color:inherit;text-decoration:underline;text-decoration-color:rgba(27,46,75,.18);
   text-underline-offset:3px;transition:.15s}
 .sl-gov:hover{color:var(--navy);text-decoration-color:var(--gold)}
+.sl-table td strong.sl-give{color:#3f6b48}
 .sl-na{color:rgba(27,46,75,.28)}
 .sl-none{padding:28px 22px;text-align:center;color:var(--text-mid);font-size:14px}
 .sl-badge{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;
