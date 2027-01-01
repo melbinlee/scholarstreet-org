@@ -294,7 +294,10 @@
   if(updatedEl && /^\d{4}-\d{2}-\d{2}$/.test(window.SS_UPDATED || '')){
     updatedEl.innerHTML = '<span class="sl-updated-dot" aria-hidden="true"></span>' +
       '<strong>Updated <time datetime="' + window.SS_UPDATED + '">' + niceDate(window.SS_UPDATED) +
-      '</time></strong> &middot; Checked for changes every Monday and Thursday';
+      '</time></strong> &middot; Checked for changes every Monday and Thursday' +
+      (/^\d{4}-\d{2}-\d{2}$/.test(window.SS_IRS_AS_OF || '')
+        ? ' &middot; IRS list as of <time datetime="' + window.SS_IRS_AS_OF + '">' + niceDate(window.SS_IRS_AS_OF) + '</time>'
+        : '');
     updatedEl.hidden = false;
   }
 

@@ -271,6 +271,14 @@
        letter and the reply, "Wednesday" = Dec. 30; status stays under the
        Dec. 7 override); Carolina Journal (NC, announced Dec. 30); WPRI (RI,
        the governor-elect, headline and video, dated by the article).
+     - 2027-01-01 additions: IRS list as of Jan. 1, 2027 has the same 37 states
+       and DC shown here as opted in or, for Virginia, under the Dec. 7 override.
+       Fox News Digital (CA, Dec. 31; Newsom's letter says California filed
+       its advance election), confirmed by Education Week (Jan. 1) and KTXL.
+       California is set to opted-in by Scholar Street's override (Mel, Jan. 1)
+       though it is not on the IRS list yet. Set irsListed when it appears there.
+       Montana's GIFTS entry set to "no" (Mel, Jan. 1): Scholar Street is listed
+       in Colorado and DC only.
      - Wikipedia, "List of current United States governors."
      Each update's url is the source Ballotpedia cites for that event (the
      Virginia release's own URL is dead, so a news report of it stands in).
@@ -459,10 +467,17 @@
       ]
     },
     "CA": {
-      "status": "pending-cold",
+      "status": "opted-in",
       "verified": true,
+      "optInDate": "2026-12-31",
+      "optInGovernor": "Gavin Newsom",
       "currentGovernor": "Gavin Newsom",
       "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Gov. Newsom opts California in for 2027, telling Treasury Secretary Bessent in a letter that the state has filed its advance election.",
+          "url": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program"
+        },
         {
           "date": "2026-12-22",
           "text": "Gov. Newsom says he is still weighing whether to opt in: “Some arguments carry weight with me, some arguments don’t.”",
@@ -2251,8 +2266,8 @@
      A state left out shows "Check back soon". Set by hand when a state is
      switched on or off for giving; the scheduled update job never edits it. */
   var GIFTS = {
-    "CO": "yes", "DC": "yes", "MT": "yes",
-    "AK": "no", "AL": "no", "IN": "no", "NJ": "no", "NY": "no", "PA": "no",
+    "CO": "yes", "DC": "yes",
+    "AK": "no", "AL": "no", "IN": "no", "MT": "no", "NJ": "no", "NY": "no", "PA": "no",
     "TX": "no", "VA": "no", "WV": "no"
   };
 
@@ -2279,11 +2294,16 @@
      was last reviewed and changed -- every update PR sets it to its run
      date, so it goes live when that PR is merged. Don't bump it on a run
      that changed nothing. */
-  window.SS_UPDATED = '2026-12-31';
+  window.SS_UPDATED = '2027-01-01';
+
+  /* The "current as of" date printed on the IRS participating-states page when
+     it was last checked. Shown in small text above the table. */
+  window.SS_IRS_AS_OF = '2027-01-01';
 
   /* Statuses Scholar Street has set by hand. publish_state_pr.py holds any
      scheduled run that changes one; only a person can lift an override. */
   window.SS_STATUS_OVERRIDES = {
+    "CA": "opted-in (Mel, 2027-01-01: election filed Dec. 31, 2026; not on the IRS list yet)",
     "VA": "not-participating (Mel, 2026-12-07: Gov. Spanberger declined)"
   };
 
