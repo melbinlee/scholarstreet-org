@@ -46,6 +46,9 @@
 # Rocky Mountain Christian Academy: its own giving page (2026-12-16).
 /give/rocky-mountain-christian-academy   https://scholarship-insights.com/donate.html?org=scholarstreet&school=rocky-mountain-christian-academy  302!
 /give/rocky-mountain-christian-academy/  https://scholarship-insights.com/donate.html?org=scholarstreet&school=rocky-mountain-christian-academy  302!
+# Sandy Spring Friends School: its own giving page.
+/give/sandy-spring-friends   https://scholarship-insights.com/donate.html?org=scholarstreet&school=sandy-spring-friends  302!
+/give/sandy-spring-friends/  https://scholarship-insights.com/donate.html?org=scholarstreet&school=sandy-spring-friends  302!
 
 # Netlify serves every page at its extensionless path with a 200, and that
 # copy carries the same canonical tag as the .html page. Search Console showed
