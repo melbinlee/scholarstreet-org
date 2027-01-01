@@ -176,7 +176,8 @@ EACH RUN
 
    Compare all of this to the file:
    - Is any state on the IRS list that isn't "opted-in" in the file, or the
-     other way around?
+     other way around? (States in `SS_STATUS_OVERRIDES` don't count: their
+     status was set by Scholar Street.)
    - Does any source describe a development (a state and date) not yet in
      that state's updates?
    If nothing is new, and today isn't a Monday, STOP: report "No changes"
@@ -251,6 +252,11 @@ EACH RUN
      it does, correct the file and list it under "Calls I made".
    - List every status change in the PR's change table with the exact words
      that justify it, so Scholar Street can confirm or reverse it.
+   - Overrides: never change the status of a state listed in
+     `window.SS_STATUS_OVERRIDES` (the check holds any run that does). Keep
+     adding its news to `updates` as usual, and still set `irsListed` when it
+     appears on the IRS list. If a primary source reverses the reason for the
+     override, mention it in the report, not in the file.
    - Standing decision (Mel, 2026-11-16): Virginia stays "opted-in" while it
      is on the IRS list. Gov. Spanberger not providing the list of
      scholarship granting organizations is not an opt-out, so don't propose
