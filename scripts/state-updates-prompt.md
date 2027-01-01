@@ -312,6 +312,8 @@ EACH RUN
      Monday check with no data changes), set window.SS_UPDATED to today's
      date. Never move it backward, and never touch it on a "No changes" run
      or a run where only the broken-link list was produced.
+   - in the same edit, set window.SS_IRS_AS_OF to the "current as of" date on
+     the IRS page you read in step 2a. Never move it backward.
    - commit with a message listing each state changed
    - push the branch. For a new branch, open a DRAFT pull request against
      main with:
