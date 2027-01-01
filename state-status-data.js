@@ -272,7 +272,8 @@
        Dec. 7 override); Carolina Journal (NC, announced Dec. 30); WPRI (RI,
        the governor-elect, headline and video, dated by the article).
      - 2027-01-01 additions: IRS list as of Jan. 1, 2027 has the same 37 states
-       and DC shown here as opted in or, for Virginia, under the Dec. 7 override.
+       and DC shown here as opted in. Virginia is back to opted-in (Mel, Jan. 1):
+       it is on the IRS list, so the Dec. 7 override is lifted.
        Fox News Digital (CA, Dec. 31; Newsom's letter says California filed
        its advance election), confirmed by Education Week (Jan. 1) and KTXL.
        California is set to opted-in by Scholar Street's override (Mel, Jan. 1)
@@ -1986,7 +1987,7 @@
       ]
     },
     "VA": {
-      "status": "not-participating",
+      "status": "opted-in",
       "verified": true,
       "currentGovernor": "Abigail Spanberger",
       "optInDate": "2026-01-01",
@@ -2303,8 +2304,7 @@
   /* Statuses Scholar Street has set by hand. publish_state_pr.py holds any
      scheduled run that changes one; only a person can lift an override. */
   window.SS_STATUS_OVERRIDES = {
-    "CA": "opted-in (Mel, 2027-01-01: election filed Dec. 31, 2026; not on the IRS list yet)",
-    "VA": "not-participating (Mel, 2026-12-07: Gov. Spanberger declined)"
+    "CA": "opted-in (Mel, 2027-01-01: election filed Dec. 31, 2026; not on the IRS list yet)"
   };
 
   /* Official governor's office website for each current governor, keyed by
